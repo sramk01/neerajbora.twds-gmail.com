@@ -1,0 +1,32 @@
+
+name: Deploy Glycodafender Website
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "glycodafender.com/**"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Deploy to Hostinger
+        uses: appleboy/scp-action@v1
+        with:
+          host: ${{ secrets.HOSTINGER_HOST }}
+          username: ${{ secrets.HOSTINGER_USERNAME }}
+          password: ${{ secrets.HOSTINGER_PASSWORD }}
+          port: ${{ secrets.HOSTINGER_PORT }}
+          source: "glycodafender.com/**"
+          target: "/home/u531733776/domains/glycodafender.com/public_html/"
+          strip_components: 1
+          overwrite: true
+          rm: false
