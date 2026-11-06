@@ -1,75 +1,60 @@
 
-name: Deploy Websites to Hostinger
+name: Automatic Website Deployment to Hostinger
 
 on:
   push:
     branches:
       - main
-    paths:
-      - "glycodafender.com/**"
-      - "glyco-defender.net/**"
-      - "shop-glycodefender.com/**"
-      - "web-glycodefender.com/**"
-      - ".github/workflows/deploy.yml"
 
   workflow_dispatch:
 
 jobs:
-  deploy:
+  discover:
     runs-on: ubuntu-latest
+
+    outputs:
+      sites: ${{ steps.find-sites.outputs.sites }}
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Deploy Glycodafender
-        uses: appleboy/scp-action@v1
-        with:
-          host: ${{ secrets.HOSTINGER_HOST }}
-          username: ${{ secrets.HOSTINGER_USERNAME }}
-          password: ${{ secrets.HOSTINGER_PASSWORD }}
-          port: ${{ secrets.HOSTINGER_PORT }}
-          source: "glycodafender.com/**"
-          target: "/home/u531733776/domains/glycodafender.com/public_html/"
-          strip_components: 1
-          overwrite: true
-          rm: false
+     
+      - name: Find all website folders
+        id: find-sites
+        shell: bash
+        run: |
+          sites=$(find . -mindepth 1 -maxdepth 1 -type d \
+            ! -name ".github" \
+            ! -name ".git" \
+            -printf '%f\n' | jq -Rsc 'split("\n") | map(select(length > 0))')
 
-      - name: Deploy Glyco Defender Net
-        uses: appleboy/scp-action@v1
-        with:
-          host: ${{ secrets.HOSTINGER_HOST }}
-          username: ${{ secrets.HOSTINGER_USERNAME }}
-          password: ${{ secrets.HOSTINGER_PASSWORD }}
-          port: ${{ secrets.HOSTINGER_PORT }}
-          source: "glyco-defender.net/**"
-          target: "/home/u531733776/domains/glyco-defender.net/public_html/"
-          strip_components: 1
-          overwrite: true
-          rm: false
+          echo "Discovered website folders: $sites"
+          echo "sites=$sites" >> "$GITHUB_OUTPUT"
 
-      - name: Deploy Shop Glyco Defender
-        uses: appleboy/scp-action@v1
-        with:
-          host: ${{ secrets.HOSTINGER_HOST }}
-          username: ${{ secrets.HOSTINGER_USERNAME }}
-          password: ${{ secrets.HOSTINGER_PASSWORD }}
-          port: ${{ secrets.HOSTINGER_PORT }}
-          source: "shop-glycodefender.com/**"
-          target: "/home/u531733776/domains/shop-glycodefender.com/public_html/"
-          strip_components: 1
-          overwrite: true
-          rm: false
 
-      - name: Deploy Web Glyco Defender
+  deploy:
+    needs: discover
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        site: ${{ fromJson(needs.discover.outputs.sites) }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Deploy ${{ matrix.site }} to Hostinger
         uses: appleboy/scp-action@v1
         with:
           host: ${{ secrets.HOSTINGER_HOST }}
           username: ${{ secrets.HOSTINGER_USERNAME }}
           password: ${{ secrets.HOSTINGER_PASSWORD }}
           port: ${{ secrets.HOSTINGER_PORT }}
-          source: "web-glycodefender.com/**"
-          target: "/home/u531733776/domains/web-glycodefender.com/public_html/"
+          source: "${{ matrix.site }}/**"
+          target: "/home/u531733776/domains/${{ matrix.site }}/public_html/"
           strip_components: 1
           overwrite: true
           rm: false
