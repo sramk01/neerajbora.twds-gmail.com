@@ -198,7 +198,7 @@ body {
 }
 
 h1 {
-    font-size: 2rem;
+    font-size: 2.8rem;
     font-weight: 700;
 }
 
@@ -246,7 +246,8 @@ ul {
 
 .feature-card {
     transition: all .3s ease;
-    border: 1px solid rgba(0, 0, 0, .05);
+    border: 1px solid rgba(0, 0, 0, 0.413);
+    border-radius: 15px;
 }
 
 .feature-card:hover {
@@ -515,7 +516,7 @@ ul {
 .ingredient-img {
     width: 250px;
     height: auto;
-     border-radius: 5%; 
+     border-radius: 50%; 
     object-fit: cover;
     display: block;
     margin: auto;
@@ -616,6 +617,9 @@ section {
     font-size: 1.4rem;
 }
 
+.bonusimg{
+    height: 245px;
+}
 
 /* Mobile View */
 @media (max-width: 768px) {
@@ -699,6 +703,7 @@ section {
 
     .bonusimg {
         margin-bottom: 25px;
+        height: auto;
     }
 
 }
