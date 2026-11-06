@@ -6,8 +6,6 @@ on:
     branches:
       - main
     paths:
-      - "glycodafender.com/**"
-      - "glyco-defender.net/**"
       - "shop-glycodefender.com/**"
       - "web-glycodefender.com/**"
       - ".github/workflows/deploy.yml"
@@ -21,32 +19,6 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
-      - name: Deploy Glycodafender
-        uses: appleboy/scp-action@v1
-        with:
-          host: ${{ secrets.HOSTINGER_HOST }}
-          username: ${{ secrets.HOSTINGER_USERNAME }}
-          password: ${{ secrets.HOSTINGER_PASSWORD }}
-          port: ${{ secrets.HOSTINGER_PORT }}
-          source: "glycodafender.com/**"
-          target: "/home/u531733776/domains/glycodafender.com/public_html/"
-          strip_components: 1
-          overwrite: true
-          rm: false
-
-      - name: Deploy Glyco Defender Net
-        uses: appleboy/scp-action@v1
-        with:
-          host: ${{ secrets.HOSTINGER_HOST }}
-          username: ${{ secrets.HOSTINGER_USERNAME }}
-          password: ${{ secrets.HOSTINGER_PASSWORD }}
-          port: ${{ secrets.HOSTINGER_PORT }}
-          source: "glyco-defender.net/**"
-          target: "/home/u531733776/domains/glyco-defender.net/public_html/"
-          strip_components: 1
-          overwrite: true
-          rm: false
 
       - name: Deploy Shop Glyco Defender
         uses: appleboy/scp-action@v1
