@@ -1,4 +1,0 @@
-User-agent: *
-Disallow: /order
-Allow: /
-Sitemap: https://shop-memoprime.com/sitemap.xml
