@@ -33,16 +33,16 @@ body {
 }
 
 .nav {
-    background-color: #1F2939;
+    background-color: #1E1D1C;
 
 }
 
 .hero-premium {
     background:
         linear-gradient(135deg,
-            #242424,
-            #1e293b,
-            #242424);
+            #1E1D1C,
+            #010101,
+            #010101);
     position: relative;
     overflow: hidden;
 }
@@ -81,6 +81,7 @@ body {
 .product-img {
     border-radius: 12px;
     animation: float 4s ease-in-out infinite;
+    height: 550px;
 }
 
 @keyframes float {
@@ -138,7 +139,7 @@ body {
 }
 
 .navcolor {
-    background-color: #1C2638;
+    background-color: #1E1D1C;
 }
 
 
@@ -147,7 +148,7 @@ body {
         linear-gradient(135deg,
             #0f172a,
             #1e293b,
-            #37470B);
+            #6C3318);
     position: relative;
     overflow: hidden;
 }
