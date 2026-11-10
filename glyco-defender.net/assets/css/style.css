@@ -207,7 +207,7 @@ h3 {
 }
 
 p {
-    font-size: 1.3rem !important;
+    font-size: 1.4rem !important;
     line-height: 1.5;
 }
 
@@ -578,7 +578,7 @@ a {
 } 
 
 .ingredient-img {
-  
+    width: 150px;
     height: 150px;
     border-radius: 50%;
     object-fit: cover;
@@ -891,12 +891,7 @@ section {
         width: 100%;
     }
 
-    .ingredient-img {
-        width: 250px;
-        object-fit: cover;
-        display: block;
-        margin: auto;
-    }
+  
 
     .navcenter {
         text-align: center;

@@ -38,11 +38,8 @@ body {
 }
 
 .hero-premium {
-    background:
-        linear-gradient(135deg,
-            #1E1D1C,
-            #010101,
-            #010101);
+    background-color: white;
+       
     position: relative;
     overflow: hidden;
 }
@@ -61,7 +58,7 @@ body {
 }
 
 .hero-title {
-    color: #fff;
+    color: #010101;
     font-size: 3rem;
     font-weight: 800;
     line-height: 1.1;
@@ -70,11 +67,11 @@ body {
 .hero-title span {
 
     margin-top: 10px;
-    color: #d1fae5;
+    color: #010101;
 }
 
 .hero-desc {
-    color: #d6d6d6;
+    color: #010101;
     margin-top: 20px;
 }
 
@@ -105,8 +102,8 @@ body {
 }
 
 .benefit-item {
-    background: rgba(255, 255, 255, .08);
-    color: white;
+    background: rgba(144, 132, 132, 0.08);
+    color: black;
     padding: 15px;
     border-radius: 12px;
     border: 1px solid rgba(255, 255, 255, .1);
@@ -135,6 +132,12 @@ body {
     .benefit-grid {
         grid-template-columns: 1fr;
     }
+
+    .product-img {
+    border-radius: 12px;
+    animation: float 4s ease-in-out infinite;
+    height: 350px;
+}
 
 }
 
@@ -272,7 +275,7 @@ ul {
     }
 
     .remove{
-        display: nono !important;
+        display: none !important;
     }
 }
 
