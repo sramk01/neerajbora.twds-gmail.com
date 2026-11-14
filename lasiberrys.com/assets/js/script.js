@@ -101,29 +101,4 @@ backToTop.addEventListener("click", function (e) {
   });
 });
 
-function copyCode() {
-  const codeText = document.getElementById("codeSnippet").innerText;
-
-  // Clipboard standard API with fallback
-  if (navigator.clipboard) {
-    navigator.clipboard.writeText(codeText).then(showToast);
-  } else {
-    const textarea = document.createElement("textarea");
-    textarea.value = codeText;
-    document.body.appendChild(textarea);
-    textarea.select();
-    document.execCommand("copy");
-    document.body.removeChild(textarea);
-    showToast();
-  }
-}
-
-function showToast() {
-  const toast = document.getElementById("copyToast");
-  toast.style.display = "block";
-  setTimeout(() => {
-    toast.style.display = "none";
-  }, 2500);
-}
-
 document.getElementById("currentYear").textContent = new Date().getFullYear();

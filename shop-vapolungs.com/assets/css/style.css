@@ -83,7 +83,7 @@ body {
 }
 
 p {
-    font-size: 1.3rem !important;
+    font-size: 1.39rem !important;
 }
 
 h2 {
@@ -149,7 +149,7 @@ a {
     text-decoration: none;
     transition: .25s ease;
     background-color: #ffffff;
-    color: #764F10 !important;
+    color: #010101 !important;
 }
 
 .navbar-cta:hover {
@@ -220,7 +220,7 @@ ul {
     font-size: clamp(38px, 5vw, 45px);
     line-height: 1.08;
     font-weight: 800;
-   
+
     margin-bottom: 0;
 }
 
@@ -228,7 +228,7 @@ ul {
 
     font-size: 18px;
     line-height: 1.7;
-    
+
 }
 
 .hero-buttons .btn1 {
@@ -282,6 +282,7 @@ ul {
 
 .check1 {
     color: white;
+
 }
 
 .trust-item i {
@@ -315,6 +316,9 @@ ul {
         justify-content: center;
     }
 
+    .hero-product-image {
+        height: auto;
+    }
 
 }
 
@@ -347,7 +351,9 @@ ul {
         padding: 5px;
     }
 
-
+    .hero-product-image {
+        height: 400px !important;
+    }
 
     .remove {
         display: none !important;
@@ -1235,8 +1241,8 @@ ul {
 }
 
 .author-avatar img {
-    width: 74px;
-    height: 74px;
+    width: 104px;
+    height: 10 4px;
     flex: 0 0 44px;
     object-fit: cover;
     display: flex;
@@ -1406,8 +1412,8 @@ ul {
     left: 0;
     right: 0;
     padding: 9px;
-    background: #764F1071;
-    color: #010101;
+   background: linear-gradient(120deg, #122849 0%, #3E5C5F 50%, #122849 100%);  
+    color: #ffffff;
     text-align: center;
     font-size: 18px;
     font-weight: 800;
@@ -1487,8 +1493,8 @@ ul {
     justify-content: center !important;
     gap: 10px;
     color: #000205;
-    font-size: 21px;
-    font-weight: 500;
+    font-size: 18px;
+    font-weight: 600;
     text-transform: capitalize !important;
 }
 
@@ -1621,8 +1627,8 @@ ul {
 }
 
 .confidence-icon {
-    width: 176px;
-    height: 176px;
+    width: 276px;
+    height: 276px;
     margin: 0 auto 20px;
     display: flex;
     align-items: center;
@@ -1690,8 +1696,8 @@ ul {
     }
 
     .confidence-icon {
-        width: 165px;
-        height: 165px;
+        width: 175px;
+        height: 175px;
         font-size: 25px;
     }
 }
@@ -1975,11 +1981,11 @@ ul {
     }
 
     h2 {
-        font-size: 1.7rem !important;
+        font-size: 1.9rem !important;
     }
 
     h1 {
-        font-size: 1.8rem !important;
+        font-size: 1.9rem !important;
     }
 }
 
@@ -2040,8 +2046,8 @@ ul {
 
 @media(max-width:575.98px) {
     .back-to-top {
-        width: 44px;
-        height: 44px;
+        width: 34px;
+        height: 34px;
         right: 15px;
         bottom: 70px;
         font-size: 16px;

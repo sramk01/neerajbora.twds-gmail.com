@@ -36,7 +36,7 @@ function showPurchaseProof() {
     <div style="display: flex; align-items: center; gap: 10px;">
         <img src="assets/image/index-img.webp" 
              alt="VapoLung Bottle" 
-             style="width: 80px; height: 80px; border-radius: 8px;">
+             style="width: 80px; height: 90px; border-radius: 8px;">
         <div>
             ⭐⭐⭐⭐⭐<br>
             <strong>${name}</strong> from <strong>${state}</strong> purchased 
@@ -101,29 +101,7 @@ backToTop.addEventListener("click", function (e) {
   });
 });
 
-function copyCode() {
-  const codeText = document.getElementById("codeSnippet").innerText;
 
-  // Clipboard standard API with fallback
-  if (navigator.clipboard) {
-    navigator.clipboard.writeText(codeText).then(showToast);
-  } else {
-    const textarea = document.createElement("textarea");
-    textarea.value = codeText;
-    document.body.appendChild(textarea);
-    textarea.select();
-    document.execCommand("copy");
-    document.body.removeChild(textarea);
-    showToast();
-  }
-}
 
-function showToast() {
-  const toast = document.getElementById("copyToast");
-  toast.style.display = "block";
-  setTimeout(() => {
-    toast.style.display = "none";
-  }, 2500);
-}
 
 document.getElementById("currentYear").textContent = new Date().getFullYear();

@@ -47,7 +47,6 @@ function showPurchaseProof() {
 `;
 
   const box = document.getElementById("purchase-proof");
-
   if (window.innerWidth < 500) {
     box.style.display = "none";
     return;
@@ -63,13 +62,10 @@ function showPurchaseProof() {
 }
 
 setInterval(showPurchaseProof, 6000);
-
 document.addEventListener("DOMContentLoaded", function () {
   const navbarCollapse = document.querySelector(".navbar-collapse");
   const navLinks = document.querySelectorAll(".navbar-collapse a");
-
   if (!navbarCollapse) return;
-
   navLinks.forEach(function (link) {
     link.addEventListener("click", function () {
       if (
@@ -84,7 +80,6 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 const backToTop = document.getElementById("backToTop");
-
 window.addEventListener("scroll", function () {
   if (window.scrollY > 400) {
     backToTop.classList.add("show");
@@ -100,30 +95,5 @@ backToTop.addEventListener("click", function (e) {
     behavior: "smooth",
   });
 });
-
-function copyCode() {
-  const codeText = document.getElementById("codeSnippet").innerText;
-
-  // Clipboard standard API with fallback
-  if (navigator.clipboard) {
-    navigator.clipboard.writeText(codeText).then(showToast);
-  } else {
-    const textarea = document.createElement("textarea");
-    textarea.value = codeText;
-    document.body.appendChild(textarea);
-    textarea.select();
-    document.execCommand("copy");
-    document.body.removeChild(textarea);
-    showToast();
-  }
-}
-
-function showToast() {
-  const toast = document.getElementById("copyToast");
-  toast.style.display = "block";
-  setTimeout(() => {
-    toast.style.display = "none";
-  }, 2500);
-}
 
 document.getElementById("currentYear").textContent = new Date().getFullYear();
