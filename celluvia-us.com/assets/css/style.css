@@ -15,7 +15,7 @@ h3 {
 }
 
 .pricing-card-bg {
-    background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #764F10 100%);
+    background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #9A6155 100%);
     border-radius: 20px;
     box-shadow: 0 10px 10px rgba(11, 19, 41, 0.15);
 }
@@ -101,7 +101,7 @@ a {
 
 .navbar {
     min-height: 76px;
-    background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #764F10 100%);
+        background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #9A6155 100%);
     box-shadow: 0 2px 12px rgba(0, 0, 0, .08);
     z-index: 1050;
     border-bottom: 1px solid rgba(0, 0, 0, 0.101);
@@ -226,7 +226,7 @@ ul {
     border-radius: 8px;
     font-weight: 700;
     transition: .25s ease;
-    background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #764F10 100%);
+        background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #9A6155 100%);
     color: white;
 }
 
@@ -546,7 +546,7 @@ ul {
 
 
 .ingredients-section {
-    background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #764F10 100%);
+        background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #9A6155 100%);
     padding: 60px 0;
     position: relative;
 }
@@ -631,11 +631,11 @@ ul {
 }
 
 .pros-cons-section {
-    background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #764F10 100%);
+        background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #9A6155 100%);
 }
 
 .new11 {
-    background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #764F10 100%);
+        background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #9A6155 100%);
 }
 
 .pros-cons-section .section-subtitle {
@@ -1109,7 +1109,7 @@ ul {
 
 .price-card-featured {
     border: 2px solid linear-gradient(120deg, #1C3656 0%, #526078 50%, #764F10 100%);
-    background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #764F10 100%);
+        background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #9A6155 100%);
 
 }
 
@@ -1137,7 +1137,7 @@ ul {
     left: 0;
     right: 0;
     padding: 9px;
-    background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #764F10 100%);
+        background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #9A6155 100%);
     color: #ffffff;
     text-align: center;
     font-size: 18px;
@@ -1270,7 +1270,7 @@ ul {
 .guarantee-box {
     padding: 45px;
     border-radius: 25px;
-    background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #764F10 100%);
+        background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #9A6155 100%);
     border: 1px solid #e9ecef;
 }
 
@@ -1541,7 +1541,7 @@ ul {
 
 
 .site-footer {
-    background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #764F10 100%);
+        background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #9A6155 100%);
     color: #fff;
 }
 
@@ -1834,7 +1834,7 @@ ul {
         justify-content: space-between;
         gap: 12px;
         padding: 10px 12px;
-        background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #764F10 100%);
+            background: linear-gradient(120deg, #1C3656 0%, #526078 50%, #9A6155 100%);
         border-top: 1px solid rgba(0, 0, 0, .08);
         box-shadow: 0 -6px 24px rgba(0, 0, 0, .14);
         backdrop-filter: blur(12px);

@@ -108,4 +108,4 @@ User-agent: Exabot
 Allow: /
 
 # Sitemap
-Sitemap: https://lasiiberry.com/sitemap.xml
+Sitemap: https://celluvia-us.com/sitemap.xml

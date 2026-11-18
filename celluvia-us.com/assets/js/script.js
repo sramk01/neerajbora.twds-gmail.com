@@ -35,12 +35,12 @@ function showPurchaseProof() {
   document.getElementById("proof-text").innerHTML = `
     <div style="display: flex; align-items: center; gap: 10px;">
         <img src="assets/image/index-img.webp" 
-             alt="Lasiberry Bottle" 
+             alt="Celluvia Bottle" 
              style="width: 80px; height: 80px; border-radius: 8px;">
         <div>
             ⭐⭐⭐⭐⭐<br>
             <strong>${name}</strong> from <strong>${state}</strong> purchased 
-            <strong>${bottleCount}</strong> of Lasiberry   
+            <strong>${bottleCount}</strong> of Celluvia   
             <br><small>${timeAgo} minutes ago</small>
         </div>
     </div>

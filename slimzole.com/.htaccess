@@ -1,0 +1,56 @@
+
+RewriteEngine On
+
+# ============================================
+# GEOIP BLOCKING
+# ============================================
+
+# Block Brazil
+RewriteCond %{ENV:GEOIP_COUNTRY_CODE} ^BR$ [NC]
+RewriteRule ^ - [F,L]
+
+# Block Boise, Idaho
+RewriteCond %{ENV:GEOIP_CITY} ^Boise$ [NC]
+RewriteRule ^ - [F,L]
+
+# ============================================
+# HIDE INTERNAL PROTECTION FILES
+# ============================================
+
+RewriteCond %{THE_REQUEST} \s/+vpn-(?:gate|config)\.php(?:[?\s]) [NC]
+RewriteRule ^vpn-(?:gate|config)\.php$ - [R=404,L]
+
+RewriteRule ^\.vpn-cache(?:/|$) - [R=404,L]
+
+# ============================================
+# PROTECT HOMEPAGE
+# ============================================
+
+RewriteRule ^$ vpn-gate.php?file=index.html [END,QSA]
+
+# ============================================
+# PROTECT EXISTING HTML FILES
+# ============================================
+
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^(.+\.html)$ vpn-gate.php?file=$1 [END,QSA]
+
+# ============================================
+# OPTIONAL EXTENSIONLESS URLS
+# ============================================
+
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+?)/?$ vpn-gate.php?file=$1.html [END,QSA]
+
+# ============================================
+# GENERAL WEBSITE CODE
+# ============================================
+
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([^/]+)$ $1.html [L]
+
+# ============================================
+# ERROR DOCUMENT
+# ============================================
+
+ErrorDocument 404 /404.html
