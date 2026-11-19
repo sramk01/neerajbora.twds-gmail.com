@@ -39,12 +39,12 @@ Natron Prime is formulated to support:
 
 ## Ingredient Information
 
-- **Muira Puama:** A Brazilian botanical traditionally used to support physical vigor, stamina, and healthy circulation.
-- **Maca:** An adaptogenic root traditionally used to support steady daily energy and endurance.
-- **Catuaba:** A traditional Brazilian botanical used to support physical endurance and overall vitality.
-- **Green Tea Extract:** An antioxidant-rich botanical that supports healthy metabolic rate and everyday energy.
-- **Caffeine:** Supports alertness, focus, and physical energy.
-- **Ashwagandha:** An adaptogen traditionally used to support a balanced response to everyday stress.
+- Muira Puama: A Brazilian botanical traditionally used to support physical vigor, stamina, and healthy circulation.
+- Maca: An adaptogenic root traditionally used to support steady daily energy and endurance.
+- Catuaba: A traditional Brazilian botanical used to support physical endurance and overall vitality.
+- Green Tea Extract: An antioxidant-rich botanical that supports healthy metabolic rate and everyday energy.
+- Caffeine: Supports alertness, focus, and physical energy.
+- Ashwagandha: An adaptogen traditionally used to support a balanced response to everyday stress.
 
 ## Directions for Use
 

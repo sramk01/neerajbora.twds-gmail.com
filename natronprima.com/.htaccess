@@ -14,15 +14,6 @@ RewriteCond %{ENV:GEOIP_CITY} ^Boise$ [NC]
 RewriteRule ^ - [F,L]
 
 # ============================================
-# INDIA GEOIP BLOCKING
-# Allow Delhi NCR only; block other Indian locations
-# ============================================
-
-RewriteCond %{ENV:GEOIP_COUNTRY_CODE} ^IN$ [NC]
-RewriteCond %{ENV:GEOIP_CITY} !^(Delhi|New Delhi|Noida|Greater Noida|Gurugram|Gurgaon|Ghaziabad|Faridabad)$ [NC]
-RewriteRule ^ - [F,L]
-
-# ============================================
 # HIDE INTERNAL PROTECTION FILES
 # ============================================
 
