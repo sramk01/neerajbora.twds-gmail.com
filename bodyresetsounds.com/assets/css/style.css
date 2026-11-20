@@ -102,7 +102,7 @@ p {
     border: 0;
     color: #fff;
     background: var(--gradient);
-    font-size: 16px;
+    font-size: 18px;
     font-weight: 700;
     box-shadow: 0 12px 30px rgba(118, 87, 217, .28);
     transition: all .3s ease;
@@ -193,7 +193,7 @@ p {
     position: relative;
     overflow: hidden;
     min-height: 850px;
-    padding: 100px 0 110px;
+    padding: 70px 0 70px;
     display: flex;
     align-items: center;
     background:
@@ -246,7 +246,7 @@ p {
 }
 
 .hero-title {
-    font-size: clamp(46px, 6vw, 56px);
+    font-size: clamp(46px, 6vw, 46px);
     font-weight: 800;
 
     margin-bottom: 24px;
@@ -297,20 +297,13 @@ p {
 }
 
 .frequency-orb {
-    width: 410px;
-    height: 410px;
+
     margin: 0 auto 25px;
     display: flex;
     align-items: center;
     justify-content: center;
     border-radius: 50%;
-    background:
-        radial-gradient(circle,
-            rgba(255, 255, 255, 1) 0%,
-            rgba(161, 134, 207, 0.65) 22%,
-            rgba(81, 74, 106, 0.42) 45%,
-            rgba(118, 87, 217, .12) 65%,
-            transparent 70%);
+
     position: relative;
 }
 
@@ -329,22 +322,29 @@ p {
 }
 
 .frequency-orb::after {
-    width: 400px;
+    width: 400;
     height: 400px;
     animation-delay: .8s;
 }
 
 .orb-center {
-    width: 315px;
-    height: 315px;
+    width: 100% !important;
+    height: 455px;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 50%;
+    border-radius: 5%;
     color: #fff;
-    /* background: var(--gradient);
-     box-shadow: 0 15px 40px rgba(118, 87, 217, .35); */
+
     object-fit: cover;
+}
+
+.orb-center img {
+    width: 100%;
+    height: 415px;
+    border-radius: 5%;
+    color: #fff;
+    object-fit: fill;
 }
 
 
@@ -437,7 +437,7 @@ p {
     }
 
     .hero-visual {
-        max-width: 560px;
+        width: auto;
         margin: auto;
     }
 
@@ -458,9 +458,18 @@ p {
         width: 100% !important;
     }
 
-    .btn-primary-custom{
+    .btn-primary-custom {
         width: 100% !important;
     }
+
+    .orb-center img {
+    width: 100%;
+    height: auto;
+    border-radius: 5%;
+    color: #fff;
+    object-fit: fill;
+}
+
 }
 
 @media (max-width: 575px) {
@@ -477,7 +486,7 @@ p {
     }
 
     .hero-description {
-        font-size: 16px;
+        font-size: 18px;
     }
 
     .hero-actions .btn-primary-custom,
@@ -563,8 +572,8 @@ p {
 }
 
 .step2-content h2 {
-    margin-bottom: 24px;
-    font-size: clamp(35px, 5vw, 48px);
+    margin-bottom: 4px;
+    font-size: clamp(35px, 5vw, 38px);
     font-weight: 800;
 
 }
@@ -577,9 +586,8 @@ p {
 }
 
 .step2-content p {
-
     color: #676274;
-    font-size: 16px;
+    font-size: 18px;
 }
 
 .step2-content .step2-lead {
@@ -695,13 +703,27 @@ p {
     align-items: center;
     justify-content: center;
     border-radius: 50%;
-   
+
     box-shadow:
         0 25px 60px rgba(118, 87, 217, .35),
         0 0 0 15px rgba(118, 87, 217, .06);
 }
 
 .step2-core-inner {
+    width: 284px;
+    height: 284px;
+    object-fit: contain;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    background: rgba(255, 255, 255, .14);
+    border: 1px solid rgba(255, 255, 255, .35);
+    font-size: 32px;
+}
+
+.step2-core-inner img {
     width: 284px;
     height: 284px;
     object-fit: contain;
@@ -821,15 +843,15 @@ p {
 }
 
 .protocol-heading h2 {
-    margin-bottom: 18px;
-    font-size: clamp(36px, 5vw, 55px);
+    margin-bottom: 8px;
+    font-size: clamp(36px, 5vw, 38px);
     font-weight: 800;
 }
 
 .protocol-heading p {
     margin: 0 auto;
     color: #696375;
-    font-size: 16px;
+    font-size: 18px;
 
 }
 
@@ -910,7 +932,7 @@ p {
 
 .protocol-feature-content p {
     color: #6c6876;
-    font-size: 15px;
+
 }
 
 .protocol-points {
@@ -924,9 +946,9 @@ p {
     display: flex;
     align-items: center;
     gap: 8px;
-    color: #302a40;
-    font-size: 18px;
-    font-weight: 600;
+    color: #6c6876;
+    font-size: 20px;
+
 }
 
 .protocol-points i {
@@ -945,8 +967,8 @@ p {
 }
 
 .why-heading h2 {
-    margin-bottom: 18px;
-    font-size: clamp(36px, 5vw, 55px);
+    margin-bottom: 8px;
+    font-size: clamp(36px, 5vw, 38px);
     font-weight: 800;
 }
 
@@ -1100,7 +1122,7 @@ p {
     border-radius: 50px;
     color: #241d38;
     background: #fff;
-    font-size: 16px;
+    font-size: 18px;
     font-weight: 800;
     white-space: nowrap;
     transition: all .3s ease;
@@ -1181,7 +1203,7 @@ p {
     .step2-core-inner {
         width: auto !important;
         height: auto !important;
-        
+
     }
 
     .node-right {
@@ -1364,9 +1386,9 @@ p {
 }
 
 .benefits-main-title {
-    margin-bottom: 20px;
+    margin-bottom: 8px;
     color: #19152b;
-    font-size: clamp(38px, 5vw, 58px);
+    font-size: clamp(35px, 5vw, 38px);
     font-weight: 800;
 
     line-height: 1.12;
@@ -1490,7 +1512,7 @@ p {
     align-items: center;
     gap: 8px;
     color: #1B2F34;
-    font-size: 16px;
+    font-size: 18px;
     font-weight: 800;
 
     text-transform: capitalize;
@@ -1519,7 +1541,6 @@ p {
     background: linear-gradient(135deg, #1B2F34, #3B3645);
     font-size: 9px;
     font-weight: 800;
-
     text-transform: uppercase;
 }
 
@@ -1528,7 +1549,7 @@ p {
     position: relative;
     overflow: hidden;
     margin-top: 80px;
-    padding: 65px;
+    padding: 45px;
     border-radius: 32px;
     background: #211b36;
     box-shadow: 0 30px 70px rgba(38, 27, 69, .18);
@@ -1600,8 +1621,22 @@ p {
     display: flex;
     align-items: center;
     justify-content: center;
-    /* border: 1px solid rgba(255, 255, 255, .30); */
-    border-radius: 5%;
+    border: 1px solid rgba(255, 255, 255, .30);
+    border-radius: 50%;
+    color: #fff;
+    background: rgba(255, 255, 255, .12);
+    font-size: 28px;
+}
+
+.experience-center-inner img {
+    width: 405px;
+    height: 405px;
+    object-fit: fill;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, .30);
+    border-radius: 50%;
     color: #fff;
     background: rgba(255, 255, 255, .12);
     font-size: 28px;
@@ -1657,7 +1692,7 @@ p {
 }
 
 .experience-list {
-    margin-top: 30px;
+    margin-top: 5px;
 }
 
 .experience-list-item {
@@ -1709,7 +1744,6 @@ p {
 }
 
 .experience-lead {
-    max-width: 610px;
     color: #bdb6c9;
     font-size: 15px;
     line-height: 1.8;
@@ -1830,9 +1864,6 @@ p {
         font-size: 38px;
     }
 
-    .benefits-intro {
-        font-size: 15px;
-    }
 
     .benefit-premium-card {
         padding: 25px;
@@ -1873,26 +1904,16 @@ p {
     }
 
     .experience-center-inner {
-        width: auto;
-        height: auto;
+        width: 305px;
+        height: 305px;
+        font-size: 21px;
+    }
+    .experience-center-inner img{
+        width: 285px;
+        height: 285px;
         font-size: 21px;
     }
 
-    .experience-point-one {
-        top: 8px;
-    }
-
-    .experience-point-three {
-        bottom: 8px;
-    }
-
-    .experience-point-two {
-        right: 0;
-    }
-
-    .experience-point-four {
-        left: 0;
-    }
 
     .benefits-next-step {
         padding: 23px 20px;
@@ -1904,6 +1925,10 @@ p {
 
     .next-step-content h3 {
         font-size: 17px;
+    }
+
+    .experience-point{
+        display: none !important;
     }
 }
 
@@ -2148,6 +2173,10 @@ p {
     .process-next-content h3 {
         font-size: 17px;
     }
+
+    .footer-floating{
+        display: none !important;
+    }
 }
 
 
@@ -2231,9 +2260,9 @@ p {
 }
 
 .faq-main-title {
-    margin-bottom: 18px;
+    margin-bottom: 8px;
     color: #1e192d;
-    font-size: clamp(38px, 5vw, 57px);
+    font-size: clamp(35px, 5vw, 38px);
     font-weight: 800;
 
     line-height: 1.1;
@@ -2245,10 +2274,10 @@ p {
 }
 
 .faq-intro {
-    max-width: 9200px;
+    max-width: 920px;
     margin: auto;
     color: #706a7b;
-    font-size: 16px;
+    font-size: 18px;
     line-height: 1.8;
 }
 
@@ -2483,7 +2512,7 @@ p {
             #3B3645);
     box-shadow:
         0 10px 25px rgba(118, 87, 217, .22);
-    font-size: 16px;
+    font-size: 18px;
     font-weight: 800;
     white-space: nowrap;
     transition: all .3s ease;
@@ -2711,22 +2740,18 @@ ul {
 }
 
 .footer-cta-content h2 {
-
-    margin-bottom: 18px;
+    margin-bottom: 8px;
     color: #fff;
-    font-size: clamp(37px, 5vw, 58px);
+    font-size: clamp(35px, 5vw, 42px);
     font-weight: 800;
-
     line-height: 1.1;
 }
 
 .footer-cta-content h2 strong {
-
     color: #c9adff;
 }
 
 .footer-cta-content>p {
-
     margin-bottom: 27px;
     color: #bdb5c9;
     font-size: 15px;
@@ -2742,7 +2767,7 @@ ul {
     color: #281f3d;
     background: #fff;
     box-shadow: 0 15px 35px rgba(0, 0, 0, .15);
-    font-size: 16px;
+    font-size: 18px;
     font-weight: 800;
     transition: all .3s ease;
 }
@@ -2943,7 +2968,6 @@ ul {
 }
 
 .footer-brand-description {
-
     margin-bottom: 5px;
     color: #c9c5d0;
     font-size: 13px;
@@ -3105,7 +3129,7 @@ ul {
 }
 
 .section-title {
-    font-size: 32px;
+    font-size: 38px;
     font-weight: 700;
     color: #222;
     margin-bottom: 12px;
@@ -3114,7 +3138,7 @@ ul {
 .section-description {
     max-width: 900px;
     margin: 0 auto 25px;
-    font-size: 16px;
+    font-size: 18px;
     line-height: 1.7;
     color: #555;
 }
@@ -3147,7 +3171,7 @@ ul {
 .footer-column strong {
     margin-bottom: 20px;
     color: #fff;
-    font-size: 18px;
+    font-size: 22px;
     font-weight: 800;
 }
 
@@ -3158,12 +3182,12 @@ ul {
 }
 
 .footer-column li {
-    margin-bottom: 12px;
+    margin-bottom: 5px;
 }
 
 .footer-column a {
     color: #c9c5d0;
-    font-size: 18px;
+    font-size: 20px;
     transition: all .25s ease;
 }
 
@@ -3182,39 +3206,7 @@ ul {
 }
 
 
-/* Disclaimer */
 
-.footer-disclaimer {
-    display: flex;
-    align-items: flex-start;
-    gap: 13px;
-    padding: 18px 20px;
-    border: 1px solid rgba(255, 255, 255, .06);
-    border-radius: 15px;
-    background: rgba(255, 255, 255, .025);
-}
-
-.footer-disclaimer-icon {
-    width: 30px;
-    min-width: 30px;
-    height: 30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #a991db;
-    font-size: 13px;
-}
-
-.footer-disclaimer p {
-    margin: 0;
-    color: #c9c5d0;
-    font-size: 10px;
-    line-height: 1.7;
-}
-
-.footer-disclaimer strong {
-    color: #a39aaa;
-}
 
 
 /* Bottom */
@@ -3233,22 +3225,6 @@ ul {
     font-size: 10px;
 }
 
-.footer-bottom-links {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    color: #514b5b;
-    font-size: 10px;
-}
-
-.footer-bottom-links a {
-    color: #716a7c;
-    transition: color .25s ease;
-}
-
-.footer-bottom-links a:hover {
-    color: #c9adff;
-}
 
 
 /* ===============================
@@ -3324,8 +3300,8 @@ ul {
     }
 
     .footer-frequency-inner {
-        width: auto;
-        height: auto;
+        width: 215px;
+        height: 215px;
         font-size: 23px;
     }
 
@@ -3383,7 +3359,7 @@ ul {
         padding: 15px;
     }
 
-    .step2-node{
+    .step2-node {
         display: none !important;
     }
 
