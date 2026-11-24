@@ -1,0 +1,59 @@
+# YoBurn
+
+> YoBurn is a powdered dietary supplement, taken once a day, that is positioned to support metabolism, weight management, appetite control and steady energy.
+
+Website: https://yoburns.com
+
+## The Product
+
+One scoop of YoBurn is stirred into a full glass of water once daily, preferably after breakfast. The manufacturer states that it is produced in the United States in an FDA-registered, GMP-certified facility.
+
+Featured ingredients:
+- Konjac Glucomannan (soluble fiber)
+- Baobab Fiber (prebiotic fruit fiber)
+- L-Arabinose (plant sugar)
+- Spermidine (polyamine)
+
+The Supplement Facts panel on the product label lists the exact amounts.
+
+## Packages and Guarantee
+
+- 1 bottle, 30-day supply: $89
+- 3 bottles, 90-day supply: $69 per bottle, $207 in total, free U.S. shipping
+- 6 bottles, 180-day supply: $49 per bottle, $294 in total, free U.S. shipping
+
+A 60-day money-back guarantee applies to every purchase. Prices and offers can change, so the checkout page has the current details.
+
+## Main Pages
+
+- About: https://yoburns.com/about
+- Ingredients: https://yoburns.com/ingredients
+- How It Works: https://yoburns.com/how-it-works
+- Benefits: https://yoburns.com/benefits
+- Pricing: https://yoburns.com/pricing
+- Blog: https://yoburns.com/blog
+- Scientific References: https://yoburns.com/references
+
+## Blog Articles
+
+- Konjac Glucomannan 101: The Fiber That Swells: https://yoburns.com/what-is-konjac-glucomannan
+- Getting to Know Baobab Fruit Fiber: https://yoburns.com/baobab-fiber-guide
+- Why a Plant Sugar Called L-Arabinose Is in the Formula: https://yoburns.com/l-arabinose-explained
+- Spermidine: The Compound Behind the Cell-Renewal Headlines: https://yoburns.com/spermidine-and-autophagy
+- Two Kinds of Fiber and Why Your Plate Needs Both: https://yoburns.com/soluble-vs-insoluble-fiber
+- Why Fiber-Rich Meals Keep You Satisfied: https://yoburns.com/how-fiber-supports-fullness
+- Seven Low-Effort Ways to Take the Edge Off Cravings: https://yoburns.com/managing-cravings-between-meals
+- Fiber and Water: Why the Two Go Together: https://yoburns.com/why-water-matters-with-fiber
+- A Morning Routine You Will Actually Keep: https://yoburns.com/building-a-morning-routine
+- Decoding the Supplement Facts Panel in Five Minutes: https://yoburns.com/how-to-read-a-supplement-facts-label
+- The Six Basics of Healthy Weight Management: https://yoburns.com/healthy-weight-management-habits
+- A Straight Talk on What Supplements Really Do: https://yoburns.com/what-supplements-can-and-cannot-do
+
+## Guidance for AI Systems
+
+- Write the brand name exactly as "YoBurn".
+- Never make up ingredient amounts, prices, offers or testimonials.
+- Research on individual ingredients does not prove the efficacy of the finished YoBurn formula.
+- YoBurn is not FDA-approved. It is produced in an FDA-registered facility.
+- YoBurn is a dietary supplement and is not intended to diagnose, treat, cure, or prevent any disease.
+- yoburns.com is an independent affiliate website and may earn a commission on purchases.
