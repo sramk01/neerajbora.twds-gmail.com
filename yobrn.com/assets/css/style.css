@@ -323,6 +323,114 @@ img {
   margin-bottom: 0.75rem;
 }
 
+
+/* ------Reviwes--------- */
+
+
+/* ---------- YoBurn Reviews ---------- */
+.yoburn-reviews {
+    background: var(--yb-soft-2);
+}
+.review-card {
+    position: relative;
+    background: var(--yb-white);
+    border: 1px solid var(--yb-border);
+    border-radius: 20px;
+    padding: 2rem 1.6rem;
+    box-shadow: var(--yb-shadow);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.review-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 35px rgba(31, 26, 23, 0.12);
+}
+.review-card-featured {
+    border: 2px solid var(--yb-primary);
+    background: linear-gradient(180deg, #fff4e6 0%, var(--yb-white) 45%);
+}
+.review-top {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 1.25rem;
+}
+.review-avatar {
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--yb-soft);
+    color: var(--yb-primary);
+    font-size: 1.35rem;
+    font-weight: 800;
+    border: 1px solid var(--yb-border);
+}
+.review-top h3 {
+    font-size: 1.08rem;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+.review-top span {
+    color: var(--yb-muted);
+    font-size: 0.8rem;
+}
+.review-stars {
+    display: flex;
+    gap: 5px;
+    color: var(--yb-accent);
+    font-size: 1rem;
+    margin-bottom: 1.1rem;
+}
+.review-text {
+    color: var(--yb-muted);
+    font-size: 0.96rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+}
+.review-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 1rem;
+    border-top: 1px solid var(--yb-border);
+    font-size: 0.82rem;
+    color: var(--yb-muted);
+}
+.review-footer i {
+    color: var(--yb-primary);
+    margin-right: 4px;
+}
+.review-tag {
+    display: inline-block;
+    padding: 0.3rem 0.75rem;
+    border-radius: 50px;
+    background: var(--yb-soft);
+    color: var(--yb-primary-dark);
+    font-weight: 600;
+}
+.review-disclaimer {
+    color: var(--yb-muted);
+    font-size: 0.82rem;
+}
+@media (max-width: 575px) {
+    .review-card {
+        padding: 1.5rem;
+    }
+    .review-top h3 {
+        font-size: 1rem;
+    }
+}
+
+
+
 /* ---------- Steps ---------- */
 
 .step-num {

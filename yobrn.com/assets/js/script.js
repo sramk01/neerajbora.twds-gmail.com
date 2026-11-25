@@ -1,43 +1,47 @@
-const backToTop = document.getElementById("backToTop");
 
-if (backToTop) {
-  window.addEventListener("scroll", function () {
-    if (window.scrollY > 400) {
-      backToTop.classList.add("show");
-    } else {
-      backToTop.classList.remove("show");
-    }
-  });
-
-  backToTop.addEventListener("click", function (e) {
-    e.preventDefault();
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth",
-    });
-  });
-}
-
+// Mobile Navbar Auto Close on Scroll
 document.addEventListener("DOMContentLoaded", function () {
-  const currentYear = document.getElementById("currentYear");
-  if (currentYear) {
-    currentYear.textContent = new Date().getFullYear();
-  }
+    const navbarMenu = document.getElementById("mainNavbar");
 
-  const navbarCollapse = document.querySelector(".navbar-collapse");
-  const navLinks = document.querySelectorAll(".navbar-collapse a");
+    if (!navbarMenu) return;
 
-  if (!navbarCollapse) return;
+    let touchStartY = 0;
 
-  navLinks.forEach(function (link) {
-    link.addEventListener("click", function () {
-      if (
-        window.innerWidth < 992 &&
-        navbarCollapse.classList.contains("show")
-      ) {
-        const collapse = bootstrap.Collapse.getOrCreateInstance(navbarCollapse);
-        collapse.hide();
-      }
+    function closeMobileMenu() {
+        if (
+            window.innerWidth < 992 &&
+            navbarMenu.classList.contains("show")
+        ) {
+            const collapse = bootstrap.Collapse.getOrCreateInstance(navbarMenu, {
+                toggle: false
+            });
+            collapse.hide();
+        }
+    }
+
+    // Detect touch start
+    document.addEventListener("touchstart", function (e) {
+        if (window.innerWidth < 992 && navbarMenu.classList.contains("show")) {
+            touchStartY = e.touches[0].clientY;
+        }
+    }, { passive: true, capture: true });
+
+    // Close menu when scrolling on mobile
+    document.addEventListener("touchmove", function (e) {
+        if (window.innerWidth < 992 && navbarMenu.classList.contains("show")) {
+            const currentY = e.touches[0].clientY;
+
+            if (Math.abs(currentY - touchStartY) > 8) {
+                closeMobileMenu();
+            }
+        }
+    }, { passive: true, capture: true });
+
+    // Close menu on page scroll
+    window.addEventListener("scroll", closeMobileMenu, { passive: true });
+
+    // Close menu after clicking navigation links or CTA
+    navbarMenu.querySelectorAll(".nav-link, .navbar-cta").forEach(function (link) {
+        link.addEventListener("click", closeMobileMenu);
     });
-  });
 });
