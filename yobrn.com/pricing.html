@@ -196,68 +196,158 @@
         </div>
     </section>
 
-    <!-- ==================== COMPARISON ==================== -->
-    <section class="py-5 bg-soft">
-        <div class="container py-lg-4">
-            <div class="row justify-content-center text-center mb-5">
-                <div class="col-lg-9">
-                    <span class="section-badge">Side by Side</span>
-                    <h2 class="section-title mb-3">Compare YoBurn Packages</h2>
-                    <p class="section-intro mb-0">
-                        Bigger packages cost less per bottle and include free U.S. shipping.
-                    </p>
-                </div>
-            </div>
-            <div class="row justify-content-center">
-                <div class="col-lg-10">
-                    <div class="table-responsive yb-table-wrap">
-                        <table class="table yb-table mb-0">
-                            <thead>
-                                <tr>
-                                    <th scope="col">Package</th>
-                                    <th scope="col">Supply</th>
-                                    <th scope="col">Per Bottle</th>
-                                    <th scope="col">Total</th>
-                                    <th scope="col">Saving vs. Single Bottles</th>
-                                    <th scope="col">U.S. Shipping</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <th scope="row">1 Bottle</th>
-                                    <td>30 days</td>
-                                    <td>$89</td>
-                                    <td>$89</td>
-                                    <td>&ndash;</td>
-                                    <td>Calculated at checkout</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">3 Bottles</th>
-                                    <td>90 days</td>
-                                    <td>$69</td>
-                                    <td>$207</td>
-                                    <td>$60</td>
-                                    <td>Free</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">6 Bottles</th>
-                                    <td>180 days</td>
-                                    <td>$49</td>
-                                    <td>$294</td>
-                                    <td>$240</td>
-                                    <td>Free</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <p class="text-center small text-secondary mt-4 mb-0">
-                        Savings compare each package with buying the same number of bottles at the 1-bottle price of
-                        $89.
-                    </p>
-                </div>
+  
+<section class="py-5 bg-soft">
+    <div class="container py-lg-4">
+        <div class="row justify-content-center text-center mb-4 mb-md-5">
+            <div class="col-lg-9">
+                <span class="section-badge">Side by Side</span>
+                <h2 class="section-title mb-3">Compare YoBurn Packages</h2>
+                <p class="section-intro mb-0">
+                    Bigger packages cost less per bottle and include free U.S. shipping.
+                </p>
             </div>
         </div>
-    </section>
+        <div class="row justify-content-center">
+            <div class="col-12 col-lg-10">
+                <div class="table-responsive yb-table-wrap">
+                    <table class="table yb-table mb-0">
+                        <thead>
+                            <tr>
+                                <th scope="col">Package</th>
+                                <th scope="col">Supply</th>
+                                <th scope="col">Per Bottle</th>
+                                <th scope="col">Total</th>
+                                <th scope="col">Saving vs. Single Bottles</th>
+                                <th scope="col">U.S. Shipping</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">1 Bottle</th>
+                                <td>30 days</td>
+                                <td>$89</td>
+                                <td>$89</td>
+                                <td>&ndash;</td>
+                                <td>Calculated at checkout</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">3 Bottles</th>
+                                <td>90 days</td>
+                                <td>$69</td>
+                                <td>$207</td>
+                                <td>$60</td>
+                                <td>Free</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">6 Bottles</th>
+                                <td>180 days</td>
+                                <td>$49</td>
+                                <td>$294</td>
+                                <td>$240</td>
+                                <td>Free</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="text-center small text-secondary mt-3 mt-md-4 mb-0">
+                    Savings compare each package with buying the same number of bottles at the 1-bottle price of $89.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<style>
+.yb-table-wrap {
+    width: 100%;
+    overflow-x: hidden;
+}
+.yb-table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    margin-bottom: 0;
+}
+.yb-table th,
+.yb-table td {
+    padding: 14px 10px;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+    vertical-align: middle;
+    line-height: 1.5;
+}
+.yb-table th:nth-child(1),
+.yb-table td:nth-child(1) {
+    width: 15%;
+}
+.yb-table th:nth-child(2),
+.yb-table td:nth-child(2) {
+    width: 12%;
+}
+.yb-table th:nth-child(3),
+.yb-table td:nth-child(3) {
+    width: 14%;
+}
+.yb-table th:nth-child(4),
+.yb-table td:nth-child(4) {
+    width: 10%;
+}
+.yb-table th:nth-child(5),
+.yb-table td:nth-child(5) {
+    width: 25%;
+}
+.yb-table th:nth-child(6),
+.yb-table td:nth-child(6) {
+    width: 24%;
+}
+@media (max-width: 991.98px) {
+    .yb-table th,
+    .yb-table td {
+        padding: 11px 7px;
+        font-size: 11px;
+    }
+    .yb-table th {
+        font-size: 10px;
+        font-weight: 700;
+    }
+}
+@media (max-width: 767.98px) {
+    .yb-table th,
+    .yb-table td {
+        padding: 9px 5px;
+        font-size: 10px;
+        line-height: 1.4;
+    }
+    .yb-table th {
+        font-size: 9px;
+    }
+}
+@media (max-width: 480px) {
+    .yb-table th,
+    .yb-table td {
+        padding: 8px 3px;
+        font-size: 9px;
+        line-height: 1.4;
+    }
+    .yb-table th {
+        font-size: 8.5px;
+        font-weight: 700;
+    }
+}
+@media (max-width: 360px) {
+    .yb-table th,
+    .yb-table td {
+        padding: 7px 2px;
+        font-size: 8px;
+        line-height: 1.35;
+    }
+    .yb-table th {
+        font-size: 10.5px;
+    }
+}
+</style>
+
 
     <!-- ==================== WHICH PACKAGE ==================== -->
     <section class="py-5">
