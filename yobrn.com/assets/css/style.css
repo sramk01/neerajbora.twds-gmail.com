@@ -23,7 +23,7 @@ html {
 }
 
 body {
-  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-family:'Times New Roman', Times, serif;
   color: var(--yb-text);
   background: var(--yb-white);
   padding-top: 72px;
@@ -37,6 +37,7 @@ h4,
 h5 {
   color: var(--yb-dark);
   line-height: 1.25;
+  
 }
 
 a {
@@ -46,7 +47,13 @@ a {
 a:hover {
   color: var(--yb-primary-dark);
 }
+p{
+  font-size: 1.3rem !important;
+}
 
+ul{
+  font-size: 1.2rem !important;
+}
 img {
   max-width: 100%;
   height: auto;
@@ -70,10 +77,11 @@ img {
 }
 
 .brand-bold {
-  font-size: 1.7rem;
+  font-size: 2rem;
   font-weight: 800;
   letter-spacing: -0.5px;
   color: var(--yb-dark);
+  
 }
 
 .brand-bold span {
@@ -89,9 +97,10 @@ img {
 }
 
 .navbar .nav-link {
-  font-weight: 500;
+  font-weight: 600;
   color: var(--yb-text);
   padding: 0.5rem 0.9rem !important;
+  font-size: 1.3rem;
 }
 
 .navbar .nav-link:hover {
@@ -173,7 +182,7 @@ img {
   border-radius: 50px;
   background: var(--yb-soft);
   color: var(--yb-primary-dark);
-  font-size: 0.8rem;
+  font-size: 1.2rem;
   font-weight: 700;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -303,7 +312,7 @@ img {
 }
 
 .yb-card h3 {
-  font-size: 1.2rem;
+  font-size: 1.4rem;
   font-weight: 700;
 }
 
@@ -314,7 +323,7 @@ img {
 
 .ingredient-tag {
   display: inline-block;
-  font-size: 0.78rem;
+  font-size: 1.1rem;
   font-weight: 600;
   color: var(--yb-primary-dark);
   background: var(--yb-soft);
@@ -370,14 +379,14 @@ img {
     font-weight: 800;
     border: 1px solid var(--yb-border);
 }
-.review-top h3 {
-    font-size: 1.08rem;
+.review-top strong {
+    font-size: 1.2rem;
     font-weight: 700;
     margin-bottom: 3px;
 }
 .review-top span {
     color: var(--yb-muted);
-    font-size: 0.8rem;
+    font-size: 1.1rem;
 }
 .review-stars {
     display: flex;
@@ -401,7 +410,7 @@ img {
     gap: 10px;
     padding-top: 1rem;
     border-top: 1px solid var(--yb-border);
-    font-size: 0.82rem;
+    font-size: 1.1rem;
     color: var(--yb-muted);
 }
 .review-footer i {
@@ -415,6 +424,7 @@ img {
     background: var(--yb-soft);
     color: var(--yb-primary-dark);
     font-weight: 600;
+
 }
 .review-disclaimer {
     color: var(--yb-muted);
@@ -598,6 +608,7 @@ img {
 .accordion-button {
   font-weight: 600;
   color: var(--yb-dark);
+  font-size: 1.3rem;
 }
 
 .accordion-button:not(.collapsed) {
@@ -608,6 +619,10 @@ img {
 
 .accordion-button:focus {
   box-shadow: none;
+}
+
+.accordion-body{
+  font-size: 1.3rem;
 }
 
 /* ---------- Final CTA ---------- */
@@ -649,6 +664,7 @@ img {
 
 .reference-list li {
   margin-bottom: 1rem;
+  font-size: 1.2rem;
 }
 
 /* ---------- Footer ---------- */
@@ -675,7 +691,7 @@ img {
 .footer-bottom-links a {
   color: #f3e8df;
   text-decoration: none;
-  font-size: 0.92rem;
+  font-size: 1.2rem;
 }
 
 .footer-bottom-links a:hover {
@@ -684,26 +700,89 @@ img {
 
 /* ---------- Back to top ---------- */
 
+
 .back-to-top {
-  position: fixed;
-  right: 20px;
-  bottom: 90px;
-  font-size: 2.4rem;
-  color: var(--yb-primary);
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 0.3s ease;
-  z-index: 999;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--yb-dark);
+      color: var(--yb-primary);
+    font-size: 38px;
+    border-radius: 50%;
+    text-decoration: none;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+    z-index: 9999;
 }
-
 .back-to-top.show {
-  opacity: 1;
-  visibility: visible;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
 }
-
 .back-to-top:hover {
+   
   color: var(--yb-primary-dark);
 }
+@media (max-width: 575px) {
+    .back-to-top {
+        right: 15px;
+        bottom: 65px;
+        width: 40px;
+        height: 40px;
+        font-size: 34px;
+    }
+}
+
+
+
+.back-to-top1 {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--yb-dark);
+      color: var(--yb-primary);
+    font-size: 38px;
+    border-radius: 50%;
+    text-decoration: none;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+    z-index: 9999;
+}
+.back-to-top1.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+.back-to-top1:hover {
+  color: var(--yb-primary-dark);
+}
+@media (max-width: 575px) {
+    .back-to-top1 {
+        right: 15px;
+        bottom: 15px !important;
+        width: 40px;
+        height: 40px;
+        font-size: 34px;
+    }
+
+
+}
+
+
 
 /* ---------- Sticky mobile CTA ---------- */
 
@@ -712,9 +791,6 @@ img {
 }
 
 @media (max-width: 767px) {
-  body {
-    padding-bottom: 70px;
-  }
 
   .cc-sticky {
     position: fixed;
@@ -784,7 +860,8 @@ img {
 }
 
 .page-hero .breadcrumb {
-  font-size: 0.9rem;
+  font-size: 1.3rem;
+  font-weight: 600;
 }
 
 .page-hero .breadcrumb a {
@@ -805,6 +882,7 @@ img {
 .section-link {
   font-weight: 600;
   text-decoration: none;
+  font-size: 1.2rem;
 }
 
 .section-link:hover {
@@ -824,13 +902,14 @@ img {
   vertical-align: middle;
   border-color: var(--yb-border);
   color: var(--yb-text);
+  font-size: 1.2rem;
 }
 
 .yb-table thead th {
   background: var(--yb-soft);
   color: var(--yb-primary-dark);
-  font-size: 0.85rem;
-  text-transform: uppercase;
+  font-size: 1.3rem;
+  text-transform: capitalize;
   letter-spacing: 0.5px;
   white-space: nowrap;
 }
@@ -844,7 +923,7 @@ img {
   color: var(--yb-white);
   font-weight: 600;
   text-decoration: none;
-  font-size: 0.95rem;
+  font-size: 1.2rem;
 }
 
 .footer-site-links a:hover {
@@ -893,7 +972,7 @@ img {
 }
 
 .blog-card-title {
-  font-size: 1.15rem;
+  font-size: 1.4rem;
   font-weight: 700;
   margin-bottom: 0.6rem;
 }
@@ -918,7 +997,7 @@ img {
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  font-size: 0.88rem;
+  font-size: 1rem;
   color: var(--yb-muted);
 }
 
@@ -978,4 +1057,9 @@ img {
   font-weight: 600;
   text-decoration: none;
   font-size: 0.95rem;
+}
+
+
+.footer-main h2{
+  font-size: 1.8rem !important;
 }

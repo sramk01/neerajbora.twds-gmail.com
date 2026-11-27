@@ -18,8 +18,6 @@
   --ys-white: #ffffff;
   --ys-radius: 10px;
   --ys-shadow: 0 8px 24px rgba(20, 48, 42, 0.07);
-  --ys-serif: "Fraunces", Georgia, "Times New Roman", serif;
-  --ys-sans: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
 
 html {
@@ -33,6 +31,7 @@ body {
   background: var(--ys-cream);
   padding-top: 74px;
   line-height: 1.7;
+  font-family: 'Times New Roman', Times, serif;
 }
 
 h1,
@@ -43,6 +42,14 @@ h4 {
   color: var(--ys-ink);
   line-height: 1.2;
   letter-spacing: -0.01em;
+}
+
+p{
+  font-size: 1.3rem !important;
+}
+
+ul{
+  font-size: 1.2rem !important;
 }
 
 a {
@@ -68,7 +75,7 @@ img {
 
 .ys-brand {
   font-family: var(--ys-serif);
-  font-size: 1.75rem;
+  font-size: 1.95rem;
   font-weight: 700;
   color: var(--ys-ink);
   text-decoration: none;
@@ -87,8 +94,8 @@ img {
 }
 
 .ys-nav .nav-link {
-  font-weight: 500;
-  font-size: 0.97rem;
+  font-weight: 700;
+  font-size: 1.2rem;
   color: var(--ys-text);
   padding: 0.5rem 0.8rem !important;
   border-bottom: 2px solid transparent;
@@ -150,6 +157,12 @@ img {
 
   .ys-cta {
     margin: 0.75rem 0 0.5rem;
+  }
+  .btn-ys{
+    width: 100% !important;
+  }
+  .btn-ys-ghost{
+    width: 100% !important;
   }
 }
 
@@ -251,9 +264,9 @@ img {
 
 .ys-kicker {
   display: inline-block;
-  font-size: 0.78rem;
+  font-size: 1.2rem;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.10em;
   text-transform: uppercase;
   color: var(--ys-clay);
   margin-bottom: 0.6rem;
@@ -410,7 +423,7 @@ img {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
-  font-size: 0.88rem;
+  font-size: 1.2rem;
 }
 
 .ys-crumbs li + li::before {
@@ -461,10 +474,11 @@ img {
   font-family: var(--ys-serif);
   color: var(--ys-ink);
   line-height: 1.2;
+  font-size: 1.2rem;
 }
 
 .ys-trust-item span {
-  font-size: 0.85rem;
+  font-size: 1.1rem;
   color: var(--ys-muted);
 }
 
@@ -528,10 +542,10 @@ img {
     background: var(--ys-sand);
     padding: 0.35rem 0.75rem;
     border-radius: 4px;
-    font-size: 0.72rem;
+    font-size: 0.92rem;
     font-weight: 700;
     letter-spacing: 0.09em;
-    text-transform: uppercase;
+    text-transform: capitalize;
     margin-bottom: 1.1rem;
 }
 .ys-review-feature .ys-review-label {
@@ -541,9 +555,8 @@ img {
 .ys-review-feature-text {
     position: relative;
     z-index: 1;
-    max-width: 650px;
     font-family: var(--ys-serif);
-    font-size: clamp(1.2rem, 2vw, 1.55rem);
+    font-size: clamp(1.2rem, 2vw, 1.85rem) !important;
     line-height: 1.65;
     color: var(--ys-white);
     margin-bottom: 2rem;
@@ -582,10 +595,10 @@ img {
     background: var(--ys-sand);
     color: var(--ys-ink);
 }
-.ys-review-person h3,
-.ys-review-card-top h3 {
+.ys-review-person strong,
+.ys-review-card-top strong {
     font-family: var(--ys-sans);
-    font-size: 0.98rem;
+    font-size: 1.2rem;
     font-weight: 700;
     margin: 0 0 0.2rem;
 }
@@ -595,7 +608,7 @@ img {
 .ys-review-person span,
 .ys-review-card-top span {
     display: block;
-    font-size: 0.83rem;
+    font-size: 1rem;
 }
 .ys-review-person span {
     color: #c9dad2;
@@ -645,7 +658,7 @@ img {
 }
 .ys-review-card p {
     color: var(--ys-muted);
-    font-size: 0.96rem;
+    font-size: 1.2rem !important;
     line-height: 1.75;
     margin-bottom: 0;
 }
@@ -683,7 +696,7 @@ img {
 }
 
 .ys-card h3 {
-  font-size: 1.25rem;
+  font-size: 1.4rem;
   font-weight: 600;
   margin-bottom: 0.6rem;
 }
@@ -1039,7 +1052,7 @@ a.ys-card:hover {
   color: var(--ys-white);
   font-size: 0.8rem;
   letter-spacing: 0.08em;
-  text-transform: uppercase;
+  text-transform: capitalize;
   white-space: nowrap;
 }
 
@@ -1059,7 +1072,7 @@ a.ys-card:hover {
   background: var(--ys-white);
   border: 1px solid var(--ys-line);
   border-radius: var(--ys-radius);
-  padding: 2.25rem;
+  padding: 1.25rem;
   box-shadow: var(--ys-shadow);
 }
 
@@ -1079,7 +1092,7 @@ a.ys-card:hover {
 .ys-faq .accordion-button {
   background: transparent;
   font-family: var(--ys-serif);
-  font-size: 1.15rem;
+  font-size: 1.3rem;
   font-weight: 600;
   color: var(--ys-ink);
   padding: 1.2rem 0;
@@ -1097,6 +1110,7 @@ a.ys-card:hover {
 .ys-faq .accordion-body {
   padding: 0 0 1.3rem;
   color: var(--ys-muted);
+  font-size: 1.3rem;
 }
 
 /* ---------- CTA band ---------- */
@@ -1287,10 +1301,10 @@ a.ys-card:hover {
 }
 
 .ys-footer h2 {
-  font-size: 0.8rem;
+  font-size: 1.2rem;
   font-family: var(--ys-sans);
   font-weight: 700;
-  letter-spacing: 0.14em;
+ 
   text-transform: uppercase;
   color: #f0b8a4;
   margin-bottom: 1rem;
@@ -1320,11 +1334,11 @@ a.ys-card:hover {
   color: #f0b8a4;
 }
 
-.ys-footer-fine {
+.ys-footer-fine p {
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   margin-top: 2.5rem;
-  padding: 1.5rem 0;
-  font-size: 0.84rem;
+  padding: 1rem 0;
+  font-size: 1.2rem !important;
   color: #9fb8ad;
 }
 
@@ -1438,6 +1452,11 @@ a.ys-card:hover {
     word-wrap: break-word;
     vertical-align: middle;
     line-height: 1.5;
+    font-size: 1.2rem;
+}
+
+.ys-table thead th{
+  font-size: 1.3rem;
 }
 .ys-table th:nth-child(1),
 .ys-table td:nth-child(1) {
@@ -1455,13 +1474,16 @@ a.ys-card:hover {
     .ys-table th,
     .ys-table td {
         padding: 10px 7px;
-        font-size: 11px;
+        font-size: 14px;
         line-height: 1.45;
     }
     .ys-table th {
-        font-size: 11px;
+        font-size: 14px;
         font-weight: 700;
     }
+    .ys-table thead th{
+  font-size: 1.1rem;
+}
 }
 @media (max-width: 400px) {
     .ys-table th,
@@ -1473,5 +1495,8 @@ a.ys-card:hover {
     .ys-table th {
         font-size: 14px;
     }
+    .ys-table thead th{
+  font-size: 14px;
+}
 }
 

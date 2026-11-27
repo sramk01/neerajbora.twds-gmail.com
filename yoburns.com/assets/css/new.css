@@ -46,11 +46,11 @@
     .ys-table th,
     .ys-table td {
         padding: 8px 3px;
-        font-size: 11px;
+        font-size: 12px;
         line-height: 1.35;
     }
     .ys-table th {
-        font-size: 11px;
+        font-size: 12px;
     }
 }
 

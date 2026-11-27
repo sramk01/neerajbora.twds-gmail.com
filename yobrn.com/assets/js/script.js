@@ -45,3 +45,25 @@ document.addEventListener("DOMContentLoaded", function () {
         link.addEventListener("click", closeMobileMenu);
     });
 });
+
+
+document.getElementById("currentYear").textContent = new Date().getFullYear();
+
+document.addEventListener("DOMContentLoaded", function () {
+    const backToTop = document.getElementById("backToTop");
+    if (!backToTop) return;
+
+    window.addEventListener("scroll", function () {
+        backToTop.classList.toggle("show", window.scrollY > 300);
+    }, { passive: true });
+
+    backToTop.addEventListener("click", function (e) {
+        e.preventDefault();
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+});
+
+
