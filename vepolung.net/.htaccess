@@ -1,0 +1,22 @@
+RewriteEngine On
+
+# ============================================
+# FORCE HTTPS
+# ============================================
+
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# ============================================
+# EXTENSIONLESS URLS
+# ============================================
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([^/]+)/?$ $1.html [L]
+
+# ============================================
+# ERROR DOCUMENT
+# ============================================
+
+ErrorDocument 404 /404.html
