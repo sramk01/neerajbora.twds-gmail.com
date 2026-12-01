@@ -42,6 +42,14 @@ img { max-width: 100%; height: auto; }
     .site-header .nav-link.is-active::after { content: ""; position: absolute; left: 9px; right: 9px; bottom: 2px; height: 2px; background: var(--amber); border-radius: 2px; }
 }
 .offcanvas .nav-link { border-bottom: 1px solid var(--line); }
+/* backdrop-filter makes the header the containing block for the fixed offcanvas,
+   which squeezes the mobile menu into the header's height and hides its links */
+@media (max-width: 1199.98px) {
+    .site-header { background: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; }
+    .site-header .offcanvas { max-width: 85vw; background: #fff; }
+    .site-header .offcanvas-body { overflow-y: auto; }
+    .site-header .offcanvas .nav-link { padding: 12px 4px !important; font-size: 1rem; white-space: normal; }
+}
 
 /* buttons */
 .btn-amber { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--amber); color: var(--forest); font-weight: 700; border: 0; border-radius: 8px; padding: 11px 22px; text-decoration: none; box-shadow: 0 4px 0 var(--amber-d); transition: transform .15s, box-shadow .15s; white-space: nowrap; }

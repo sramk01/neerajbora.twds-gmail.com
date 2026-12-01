@@ -42,7 +42,13 @@ img { max-width: 100%; height: auto; }
 .site-head .btn-coral { white-space: nowrap; padding: 10px 20px; }
 .site-head .nav-link:hover, .site-head .nav-link.is-current { color: var(--violet); }
 .site-head .nav-link.is-current::after { content: ""; position: absolute; left: 8px; right: 8px; bottom: 0; height: 2px; background: var(--coral); border-radius: 2px; }
-@media (max-width: 1199.98px) { .site-head .navbar-collapse { padding: 14px 0 6px; } .site-head .btn-coral { margin-top: 10px; } }
+@media (max-width: 1199.98px) {
+    .site-head .navbar-collapse { padding: 14px 0 6px; }
+    .site-head .btn-coral { margin-top: 10px; }
+    /* sticky header + fixed bottom bar: let the open menu scroll instead of being cut off */
+    .site-head { background: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; }
+    .site-head .navbar-collapse.show { max-height: calc(100vh - 190px); max-height: calc(100dvh - 190px); overflow-y: auto; overscroll-behavior: contain; }
+}
 
 /* buttons */
 .btn-pill { border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; text-decoration: none; padding: 11px 24px; transition: transform .2s, box-shadow .2s; }

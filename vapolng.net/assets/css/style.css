@@ -85,6 +85,8 @@ h1, h2, h3, h4 { color: var(--vl-navy); font-weight: 700; line-height: 1.25; }
 @media (max-width: 1199.98px) {
     .navbar-collapse { padding: 12px 0; }
     .navbar-cta { margin-top: 8px; }
+    /* fixed header: let the open menu scroll instead of running off-screen */
+    .navbar-collapse.show { max-height: calc(100vh - 80px); max-height: calc(100dvh - 80px); overflow-y: auto; overscroll-behavior: contain; }
 }
 
 /* ---------- Buttons ---------- */
