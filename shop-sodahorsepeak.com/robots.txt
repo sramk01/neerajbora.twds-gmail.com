@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /order.html
+Disallow: /order
+Disallow: /vpn-gate.php
+Disallow: /vpn-config.php
+
+# Sitemap
+Sitemap: https://shop-sodahorsepeak.com/sitemap.xml
