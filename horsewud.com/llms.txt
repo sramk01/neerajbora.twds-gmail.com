@@ -8,7 +8,7 @@ Horsewood is a capsule-based daily supplement designed to complement a balanced 
 ## Main Pages
 
 - [Horsewood Official Website](https://horsewud.com): Official website and general information about Horsewood.
-- [Horsewood Order Page](https://horse-wood.co/order): Product ordering and available package options.
+- [Horsewood Order Page](order.html): Product ordering and available package options.
 
 ## Products
 
