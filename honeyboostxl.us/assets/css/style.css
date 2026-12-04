@@ -22,6 +22,10 @@ html {
     scroll-padding-top: 90px;
 }
 
+html, body{
+    overflow-x: hidden;
+}
+
 body {
     font-family: 'Times New Roman', Times, serif;
     color: var(--vl-text);
@@ -47,8 +51,12 @@ a:hover {
     color: var(--vl-navy);
 }
 
-ul{
-    font-size: 1.2rem;
+ul li{
+    font-size: 1.2rem !important;
+}
+
+ol li{
+     font-size: 1.2rem !important;
 }
 
 img {
@@ -116,12 +124,20 @@ h4 {
     font-size: 1.2rem;
     padding: 8px 10px !important;
     border-radius: 8px;
+    transition: all 0.3s ease;
 }
 
 .navbar .nav-link:hover,
-.navbar .nav-link.active {
+.navbar .nav-link.active,
+.navbar .nav-link:focus,
+.navbar .nav-link:focus-visible {
     color: var(--vl-blue);
     background: var(--vl-soft);
+    outline: none;
+}
+
+.navbar .nav-link:focus:not(:focus-visible) {
+    outline: none;
 }
 
 .navbar-cta {
@@ -137,6 +153,7 @@ h4 {
     white-space: nowrap;
     box-shadow: 0 6px 16px rgba(255, 122, 0, 0.3);
     transition: transform .2s ease;
+    font-size: 1.2rem;
 }
 
 .navbar-cta:hover {
@@ -160,6 +177,12 @@ h4 {
         overflow-y: auto;
         overscroll-behavior: contain;
     }
+
+    .vl-card img{
+    width: 100%;
+    height: auto;
+}
+
 }
 
 /* ---------- Buttons ---------- */
@@ -276,6 +299,7 @@ h4 {
     font-weight: 500;
     color: #fff;
     height: 100%;
+    font-size: 1.2rem;
 }
 
 .hero-feature i {
@@ -307,7 +331,7 @@ h4 {
     align-items: center;
     gap: 6px;
     font-weight: 600;
-    font-size: .92rem;
+    font-size: 1rem;
     color: var(--vl-navy);
 }
 
@@ -352,6 +376,10 @@ h4 {
     color: var(--vl-muted);
 }
 
+.vl-card img{
+    width: 100%;
+    height: 280px;
+}
 
 
 .ingredient-tag {
@@ -742,7 +770,7 @@ h4 {
     background: radial-gradient(circle at 80% 20%, #0F120E 0%, var(--vl-navy) 60%, #061a3c 100%);
     color: #cfe2ff;
     text-align: center;
-    padding: 60px 0;
+    padding: 40px 0;
 }
 
 .page-hero h1 {
@@ -819,6 +847,7 @@ h4 {
 .step-list li {
     margin-bottom: 10px;
     padding-left: 4px;
+    font-size: 1.2rem;
 }
 
 .ref-list li {
@@ -888,7 +917,7 @@ h4 {
 
 .blog-card h2,
 .blog-card h3 {
-    font-size: 1.15rem;
+    font-size: 1.3rem;
     margin: 8px 0 10px;
 }
 
@@ -1058,9 +1087,31 @@ h4 {
         padding: 22px;
     }
 
-    .footer-bottom{
+   
+}
+
+@media(max-width:992px){
+     .footer-bottom{
         display: flex;
         justify-content: center !important;
         text-align: center !important;
+    }
+
+    .navbar-nav{
+        text-align: center !important;
+    }
+
+    .navbar-cta{
+        width: 100%;
+       display: flex;
+       justify-content: center;
+      
+    }
+
+    .btn-vl{
+        width: 100%;
+    }
+    .btn-vl-outline-light{
+        width: 100%;
     }
 }
