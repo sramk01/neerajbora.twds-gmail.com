@@ -3,13 +3,13 @@
    ========================================================== */
 
 :root {
-    --bg: #0A1426;
-    --vl-navy: #0A1426;
+    --bg: #111720;
+    --vl-navy: #111720;
     --vl-blue: #532B08;
     --vl-sky: #EA8A16;
-    --vl-teal: #ff7a00;
+    --vl-teal: #040404;
     --vl-gold: #f2b01e;
-    --vl-orange: #ff7a00;
+    --vl-orange: #F78100;
     --vl-text: #26344a;
     --vl-muted: #5c6b80;
     --vl-soft: #f1f7fd;
@@ -84,7 +84,7 @@ h4 {
 .navbar {
     box-shadow: 0 2px 18px rgba(10, 42, 92, 0.08);
     padding: 12px 0;
-background: linear-gradient(135deg, #0A1426 0%, #000000 100%);    border-bottom: 0.5px solid #883C08;
+background: linear-gradient(135deg, #111720 0%, #040404 100%);    border-bottom: 0.5px solid #883C08;
 }
 
 .logo-text {
@@ -750,7 +750,7 @@ background: linear-gradient(135deg, #0A1426 0%, #000000 100%);    border-bottom:
 
 /* ---------- CTA band ---------- */
 .cta-band {
-   background: linear-gradient(135deg, #0A1426 0%, #091223 100%);
+   background: linear-gradient(140deg, #1A2B49 80%, #F98809 48%);
     color: #dbe9ff;
     padding: 70px 0;
 }
@@ -773,7 +773,7 @@ background: linear-gradient(135deg, #0A1426 0%, #000000 100%);    border-bottom:
 
 /* ---------- Page hero ---------- */
 .page-hero {
-    background: radial-gradient(circle at 80% 20%, #0F120E 0%, #091324 60%, #000000 100%);
+    background: radial-gradient(circle at 80% 20%, #0F120E 0%, #091324 60%, #040404 100%);
     color: #cfe2ff;
     text-align: center;
     padding: 40px 0;
@@ -891,6 +891,63 @@ background: linear-gradient(135deg, #0A1426 0%, #000000 100%);    border-bottom:
     color: var(--vl-blue);
     font-size: 1.3rem;
     margin-top: 3px;
+}
+
+
+/* ==================== INGREDIENT CARDS ==================== */
+.ingredient-card {
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ingredient-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.09) !important;
+}
+
+.ingredient-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.ingredient-number {
+    font-size: 2.3rem;
+    line-height: 1;
+    font-weight: 800;
+    color: #e9ecef;
+}
+
+.ingredient-card h3 {
+    color: #212529;
+}
+
+.ingredient-card p {
+    line-height: 1.75;
+}
+
+.ingredient-link {
+    display: inline-flex;
+    align-items: center;
+    transition: gap 0.2s ease;
+}
+
+.ingredient-link:hover {
+    gap: 5px;
+}
+
+@media (max-width: 575.98px) {
+    .ingredient-card {
+        padding: 1.35rem !important;
+    }
+
+    .ingredient-number {
+        font-size: 1.9rem;
+    }
 }
 
 /* ----------benefits card--------- */
@@ -1108,7 +1165,7 @@ background: linear-gradient(135deg, #0A1426 0%, #000000 100%);    border-bottom:
 
 /* ---------- Footer ---------- */
 .site-footer {
-    background: linear-gradient(to top, #0A1426 0%, #000000 100%);
+    background: linear-gradient(to top, #0a1425 0%, #040404 100%);
     color: #9fb4d3;
     padding: 60px 0 24px;
     font-size: 1.3rem;
