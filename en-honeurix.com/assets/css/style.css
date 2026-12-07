@@ -47,6 +47,7 @@ p {
 
 h3 {
     font-size: 1.3rem !important;
+    font-weight: 600 !important;
 }
 
 a {
@@ -75,7 +76,7 @@ h2,
 h3,
 h4 {
     color: var(--vl-navy);
-    font-weight: 700;
+    font-weight: 700 !important;
     line-height: 1.25;
 }
 
