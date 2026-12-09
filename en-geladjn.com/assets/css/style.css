@@ -317,3 +317,8 @@ p { margin: 0 0 1em; }
   .banner-chip b { font-size: 1rem; }
   .banner-btns .pill { flex: 1 1 100%; text-align: center; }
 }
+
+/* Full-width buttons on mobile */
+@media (max-width: 640px) {
+  .pill:not(.pill-sm), .site-nav .pill, header .pill { display: block; width: 100%; flex: 1 1 100%; box-sizing: border-box; text-align: center; white-space: normal; }
+}

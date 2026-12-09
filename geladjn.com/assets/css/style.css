@@ -308,3 +308,8 @@ p { margin: 0 0 1em; }
   html { scroll-behavior: auto; }
   .button, .accordion summary::after { transition: none; }
 }
+
+/* Full-width buttons on mobile */
+@media (max-width: 640px) {
+  .button:not(.masthead-cta) { display: block; width: 100%; flex: 1 1 100%; box-sizing: border-box; text-align: center; white-space: normal; }
+}

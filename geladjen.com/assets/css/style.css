@@ -349,3 +349,8 @@ p { margin: 0 0 1.05em; }
   .doctor-note, .ledger article, .review-tips, .trio-panel { padding: 26px 22px; }
   .claim-foot .arrow-link { margin-left: 0; display: inline-block; margin-top: 10px; }
 }
+
+/* Full-width buttons on mobile */
+@media (max-width: 640px) {
+  .button:not(.mast-order) { display: block; width: 100%; flex: 1 1 100%; box-sizing: border-box; text-align: center; white-space: normal; }
+}

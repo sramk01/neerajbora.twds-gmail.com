@@ -258,3 +258,8 @@ p { margin: 0 0 1em; }
   .quick th, .quick td { padding: 11px 12px; }
 }
 .note.narrow { margin-left: auto; margin-right: auto; }
+
+/* Full-width buttons on mobile */
+@media (max-width: 640px) {
+  .btn { display: block; width: 100%; flex: 1 1 100%; box-sizing: border-box; text-align: center; white-space: normal; }
+}
