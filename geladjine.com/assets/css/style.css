@@ -219,3 +219,42 @@ p { margin: 0 0 1em; }
   html { scroll-behavior: auto; }
   .btn { transition: none; }
 }
+
+/* ---- Home page additions ---- */
+.utility { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 28px; }
+.utility li { position: relative; padding-left: 14px; }
+.utility li::before { content: ""; position: absolute; left: 0; top: 50%; width: 6px; height: 6px; margin-top: -3px; border-radius: 50%; background: var(--gold-soft); }
+.center-lead { margin-inline: auto; }
+.mt-sm { margin-top: 32px; }
+
+.why-grid { list-style: none; counter-reset: why; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.why-grid li { counter-increment: why; background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: var(--radius); padding: 26px 26px 22px; box-shadow: var(--shadow); }
+.why-grid li::before { content: "0" counter(why); display: block; font-family: var(--serif); font-size: 2.2rem; font-weight: 700; line-height: 1; color: var(--gold-soft); margin-bottom: 10px; }
+.why-grid p { margin: 0; color: var(--muted); }
+
+.quick { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
+.quick th, .quick td { padding: 13px 18px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.quick th { width: 34%; font-weight: 600; background: var(--cream); color: var(--ink); }
+.quick tr:last-child th, .quick tr:last-child td { border-bottom: 0; }
+#glance .table-wrap { margin-bottom: 0; }
+
+.perday { font-size: .92rem; font-weight: 600; color: var(--ink); margin-bottom: 2px; }
+
+.split-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 24px; }
+.split-cards .ticks { margin-bottom: 0; }
+.dashes { list-style: none; padding: 0; margin: 0; }
+.dashes li { position: relative; padding-left: 30px; margin-bottom: 8px; }
+.dashes li::before { content: ""; position: absolute; left: 2px; top: .78em; width: 14px; height: 2px; background: var(--gold); border-radius: 2px; }
+
+#ordering .steps { margin-bottom: 20px; }
+
+@media (max-width: 960px) {
+  .why-grid, .split-cards { grid-template-columns: 1fr; max-width: 460px; margin-inline: auto; }
+  .split-cards { margin-bottom: 24px; }
+}
+@media (max-width: 600px) {
+  .utility { flex-direction: column; align-items: center; gap: 2px; }
+  .quick th { width: 40%; }
+  .quick th, .quick td { padding: 11px 12px; }
+}
+.note.narrow { margin-left: auto; margin-right: auto; }
