@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /order.html
+Disallow: /order
+
+# Sitemap
+Sitemap: https://rozedil.com/sitemap.xml
