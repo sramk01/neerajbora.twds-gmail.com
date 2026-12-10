@@ -146,3 +146,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .ta .steps{grid-template-columns:repeat(2,1fr)}
 .ta .steps li:last-child{grid-column:1/-1}
 @media (max-width:820px){.ta .steps{grid-template-columns:1fr}}
+
+/* ---- scrolling offer ticker ---- */
+.ticker{overflow:hidden;background:#fff4c2;color:var(--ink);font-size:.8rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;line-height:1.2;padding:.5rem 0;white-space:nowrap}
+.ticker-track{display:flex;width:max-content;animation:ticker 28s linear infinite}
+.ticker:hover .ticker-track,.ticker:focus-within .ticker-track{animation-play-state:paused}
+.ticker-set{display:flex;align-items:center;justify-content:space-around;flex:none;min-width:100vw;margin:0;padding:0;list-style:none}
+.ticker-set li{display:flex;align-items:center;padding:0 1.4rem}
+.ticker-set li::before{content:"";width:.4rem;height:.4rem;border-radius:50%;background:currentColor;margin-right:2.8rem;flex:none}
+.ticker-set .pill{background:var(--brand);color:var(--accent);border-radius:99px;padding:.3rem .9rem;margin:0 1.4rem}
+.ticker-set .pill::before{margin-right:.45rem;width:.38rem;height:.38rem}
+@keyframes ticker{to{transform:translateX(-50%)}}
+@media (max-width:560px){.ticker{font-size:.72rem}.ticker-track{animation-duration:20s}.ticker-set li{padding:0 .9rem}.ticker-set li::before{margin-right:1.8rem}.ticker-set .pill{margin:0 .9rem}}
+@media (prefers-reduced-motion:reduce){.ticker{white-space:normal}.ticker-track{animation:none;width:auto}.ticker-set{min-width:0;flex-wrap:wrap;justify-content:center;row-gap:.35rem;width:100%}.ticker-set[aria-hidden]{display:none}}
