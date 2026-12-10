@@ -40,15 +40,16 @@ p{margin:0 0 1em}
 .block{padding:clamp(2.5rem,6vw,4.5rem) 0}
 .alt{background:var(--soft)}
 .block h3{margin-top:1.4em}
-.split{display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem;align-items:center}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:2.5rem;align-items:center}
 .figure{margin:0}
 .figure img{width:100%;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
 .figure figcaption{font-size:.8rem;color:var(--muted);margin-top:.5rem}
 .figure-label{max-width:300px;margin:1.5rem auto}
-.figure-plain img{border:0;background:none;max-height:460px;width:auto;margin-inline:auto}
-.seal img{max-width:220px;border:0;background:none;margin-inline:auto}
+.figure-plain img{border:0;background:none;max-height:640px;width:auto;margin-inline:auto}
+.figure-big img{max-height:none;width:100%;max-width:560px}
+.seal img{max-width:380px;width:100%;border:0;background:none;margin-inline:auto}
 .prose .seal{margin:1.5rem 0}
-.prose .seal img{max-width:150px;margin:0}
+.prose .seal img{max-width:240px;margin:0}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;margin:1.5rem 0}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1.3rem}
 .card h3{margin-top:0}
