@@ -70,3 +70,5 @@ table{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;backgr
 @media(max-width:1020px){.tiles{grid-template-columns:repeat(2,1fr)}.lgrid{grid-template-columns:1fr 1fr}}
 @media(max-width:720px){.tiles,.lgrid,.pc{grid-template-columns:1fr}.tiles{margin-top:1.5rem}}
 
+.sec{padding:clamp(1.75rem,3.5vw,2.75rem) 0}.sec-head{margin-bottom:1.25rem}.cta-band{padding:clamp(2rem,4vw,3rem) 0}.banner{padding:clamp(1.5rem,3.5vw,2.5rem) 0}.prose>:first-child{margin-top:0}.prose>:last-child{margin-bottom:0}.prose>h2{margin-top:1.4em}.rhythm,.guar{margin-top:1.5rem}
+.sec:not(.alt)+.sec:not(.alt),.sec.alt+.sec.alt{padding-top:0}
