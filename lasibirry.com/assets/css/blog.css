@@ -1,0 +1,253 @@
+
+/* ==================== LASIBERRY BLOG DESIGN ==================== */
+.blog-detail-hero {
+    background: linear-gradient(135deg,#1C3656 0%,#7F2D1B 100%);
+    color: #fff;
+    overflow: hidden;
+}
+.blog-detail-hero h1 {
+    font-size: clamp(28px,4vw,42px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+.blog-detail-hero p {
+    color: rgba(255,255,255,.88);
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+.blog-hero-image {
+    width: 100%;
+    min-height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 15px;
+}
+.blog-hero-image img {
+    height: auto;
+    max-height: 360px;
+    border-radius: 15px;
+}
+.blog-article-card,
+.blog-sidebar-card {
+    background: #fff;
+    border: 1px solid #e9edf2;
+    box-shadow: 0 8px 25px rgba(28,54,86,.06);
+}
+.blog-article-card h2 {
+    color: #1C3656;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+.blog-article-card p,
+.blog-check-list {
+    color: #687386;
+    line-height: 1.8;
+}
+.blog-article-card p {
+    margin-bottom: 1.2rem;
+}
+.blog-category {
+    display: inline-block;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+.ingredient-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.ingredient-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 18px;
+    border-radius: 12px;
+    background: #f5f7fa;
+}
+.ingredient-number {
+    min-width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 700;
+    background: linear-gradient(135deg,#1C3656,#7F2D1B);
+}
+.ingredient-item h3 {
+    color: #1C3656;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+.ingredient-item p {
+    margin-bottom: 0;
+}
+.blog-check-list {
+    padding-left: 20px;
+}
+.blog-check-list li {
+    padding-left: 5px;
+    margin-bottom: 12px;
+}
+.blog-sidebar {
+    position: sticky;
+    top: 100px;
+}
+.blog-sidebar-card h3 {
+    color: #1C3656;
+    font-size: 21px;
+}
+.sidebar-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 13px 0;
+    border-bottom: 1px solid #e9edf2;
+   
+}
+.sidebar-info:last-child {
+    border-bottom: 0;
+}
+.sidebar-info span {
+    color: #8791a0;
+    font-size: 13px;
+}
+.sidebar-info strong {
+    color: #1C3656;
+}
+.sidebar-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 0;
+    color: #1C3656;
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px solid #e9edf2;
+}
+.sidebar-link:last-child {
+    border-bottom: 0;
+}
+.sidebar-link:hover {
+    color: #7F2D1B;
+}
+.blog-sidebar-cta {
+    background: linear-gradient(135deg,#E8EEF5 0%,#F5E5E5 100%);
+}
+.blog-sidebar-cta h3 {
+    color: #1C3656;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+.blog-sidebar-cta p {
+    color: #687483;
+    line-height: 1.7;
+}
+.blog-read-btn {
+    background: #1C3656;
+    color: #fff;
+    border: 1px solid #1C3656;
+    border-radius: 50px;
+    padding: .75rem 1.5rem;
+    font-weight: 600;
+}
+.blog-read-btn:hover {
+    background: #7F2D1B;
+    border-color: #7F2D1B;
+    color: #fff;
+}
+@media(max-width:991px) {
+    .blog-sidebar {
+        position: static;
+    }
+}
+@media(max-width:575px) {
+    .blog-detail-hero h1 {
+        font-size: 28px;
+    }
+    .blog-hero-image {
+        min-height: 220px;
+    }
+    .blog-article-card {
+        padding: 22px !important;
+    }
+    .blog-article-card h2 {
+        font-size: 21px;
+    }
+}
+
+/* ==================== REVIEW HIGHLIGHT CARDS ==================== */
+.review-highlight {
+    background: linear-gradient(135deg, #E8EEF5 0%, #F5E5E5 100%);
+    border: 1px solid #e2e7ed;
+    border-left: 4px solid #1C3656;
+    border-radius: 15px;
+    transition: all .3s ease;
+}
+.review-highlight:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(28,54,86,.08);
+}
+.review-highlight-label {
+    display: inline-block;
+    color: #7F2D1B;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+.review-person {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+.review-avatar {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #1C3656;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 50%;
+}
+.review-person h3 {
+    color: #1C3656;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 3px;
+}
+.review-person span {
+    color: #687386;
+    font-size: 13px;
+}
+.review-highlight p {
+    color: #687386;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+@media (max-width: 576px) {
+    .review-highlight {
+        padding: 18px !important;
+    }
+    .review-person h3 {
+        font-size: 16px;
+    }
+    .review-highlight p {
+        font-size: 14px;
+    }
+}
