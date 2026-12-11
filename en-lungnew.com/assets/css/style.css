@@ -52,6 +52,6 @@ table{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;backgr
 .foot{background:var(--foot);color:var(--footi)}.foot .brand,.foot h2{color:#fff}.foot .brand svg{color:var(--y)}.foot h2{font-family:var(--font)}.foot a{color:var(--footi)}.foot a:hover{color:#fff}
 .buybar{background:var(--pd);color:#fff}.buybar .btn{background:var(--y);color:var(--yi)}
 @media(max-width:1020px){.nav{background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 20px 30px -20px rgba(0,0,0,.3)}}
-.grid+.smallprint{margin-top:1rem}
+.grid+.smallprint{margin-top:1rem}.guar>img{width:140px;height:auto}.badge-row{padding-top:2.2rem;margin-bottom:-1.5rem}.badge-row img{width:120px;height:auto}
 @media(max-width:720px){.post-list{grid-template-columns:1fr}}
 
