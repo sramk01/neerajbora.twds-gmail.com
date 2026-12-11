@@ -15,7 +15,7 @@ h3 {
 
 
 .pricing-card-bg {
-    background: linear-gradient(135deg, #1B5077 0%, #142B48 100%);
+    background: linear-gradient(135deg, #3E414F 0%, #591103 100%);
     border-radius: 20px;
     box-shadow: 0 10px 10px rgba(11, 19, 41, 0.15);
 }
@@ -95,7 +95,7 @@ a {
 
 .navbar {
     min-height: 76px;
-    background: linear-gradient(135deg, #1B5077 0%, #142B48 100%);
+    background: linear-gradient(135deg, #3E414F 0%, #591103 100%);
     box-shadow: 0 2px 12px rgba(0, 0, 0, .08);
     z-index: 1050;
     border-bottom: 1px solid rgba(0, 0, 0, 0.101);
@@ -196,7 +196,7 @@ ul {
 }
 
 .hero-section {
-    background: linear-gradient(135deg, #E8EEF5 0%, #F5E5E5 100%);
+    background: linear-gradient(135deg, #E8EEF5 0%, #f8f7f7 100%);
 }
 
 
@@ -218,7 +218,7 @@ ul {
     border-radius: 8px;
     font-weight: 700;
     transition: .25s ease;
-    background: linear-gradient(135deg, #1B5077 0%, #142B48 100%);
+    background: linear-gradient(135deg, #3E414F 0%, #591103 100%);
     color: white;
 }
 
@@ -483,7 +483,7 @@ ul {
 
 
 .ingredients-section {
-    background: linear-gradient(135deg, #1B5077 0%, #142B48 100%);
+    background: linear-gradient(135deg, #3E414F 0%, #591103 100%);
     padding: 60px 0;
     position: relative;
 }
@@ -569,7 +569,7 @@ ul {
 
 
 .pros-cons-section {
-    background: linear-gradient(135deg, #1B5077 0%, #142B48 100%);
+    background: linear-gradient(135deg, #3E414F 0%, #591103 100%);
 }
 
 .pros-cons-section .section-title {
@@ -940,8 +940,7 @@ ul {
 }
 
 .blood {
-    height: 700px;
-    border-radius: 15px;
+        border-radius: 15px;
 }
 
 
@@ -996,7 +995,7 @@ ul {
 
 .price-card-featured {
     border: 2px solid #1C3656;
-    background: linear-gradient(135deg, #1B5077 0%, #142B48 100%);
+    background: linear-gradient(135deg, #3E414F 0%, #591103 100%);
 }
 
 .popular-label {
@@ -1430,7 +1429,7 @@ ul {
 
 
 .site-footer {
-    background: linear-gradient(135deg, #1B5077 0%, #142B48 100%);
+    background: linear-gradient(135deg, #3E414F 0%, #591103 100%);
     color: #fff;
 }
 

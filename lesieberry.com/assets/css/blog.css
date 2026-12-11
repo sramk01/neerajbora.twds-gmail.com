@@ -1,9 +1,10 @@
 
 /* ==================== LASIBERRY BLOG DESIGN ==================== */
 .blog-detail-hero {
-    background: linear-gradient(135deg,#1C3656 0%,#163657 100%);
+    background: linear-gradient(135deg,#1C3656 0%,#581307 100%);
     color: #fff;
     overflow: hidden;
+    border-radius: 5px;
 }
 .blog-detail-hero h1 {
     font-size: clamp(28px,4vw,42px);
