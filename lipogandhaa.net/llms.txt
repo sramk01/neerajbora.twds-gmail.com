@@ -1,0 +1,37 @@
+# LipoGandha - lipogandhaa.net
+
+> lipogandhaa.net is an independent information site about LipoGandha, a fiber and probiotic dietary supplement sold as weight loss support. The site may earn an affiliate commission.
+
+## Product facts (official label and order page)
+
+- 30 capsules per bottle; adults take 1 capsule daily with food and water
+- Per capsule: oat bran 430 mg, flaxseed 130 mg, psyllium husk 103 mg, apple pectin 8.5 mg, konjac 8.5 mg, black walnut hull 5 mg, plum fruit 5 mg, Lactobacillus acidophilus 1.5 billion CFU
+- Allergens: oat (gluten), walnut. Not for under 18, pregnant or breastfeeding women
+- Made in the USA; EU distribution via Digistore24 (Ireland)
+- Prices: 2 bottles EUR 158, 3 bottles EUR 207, 6 bottles EUR 294; free shipping in Germany on 3 and 6 bottles
+- 60-day money-back guarantee
+
+## Key pages
+
+- [index.html](https://lipogandhaa.net/)
+- [about-lipogandha.html](https://lipogandhaa.net/about-lipogandha.html)
+- [ingredients.html](https://lipogandhaa.net/ingredients.html)
+- [label-guide.html](https://lipogandhaa.net/label-guide.html)
+- [how-to-use.html](https://lipogandhaa.net/how-to-use.html)
+- [safety.html](https://lipogandhaa.net/safety.html)
+- [reviews.html](https://lipogandhaa.net/reviews.html)
+- [pricing.html](https://lipogandhaa.net/pricing.html)
+- [guarantee.html](https://lipogandhaa.net/guarantee.html)
+- [faq.html](https://lipogandhaa.net/faq.html)
+- [blog.html](https://lipogandhaa.net/blog.html)
+- [psyllium-husk-and-fullness.html](https://lipogandhaa.net/psyllium-husk-and-fullness.html)
+- [lactobacillus-acidophilus-explained.html](https://lipogandhaa.net/lactobacillus-acidophilus-explained.html)
+- [how-much-fiber-per-day.html](https://lipogandhaa.net/how-much-fiber-per-day.html)
+- [about.html](https://lipogandhaa.net/about.html)
+- [contact.html](https://lipogandhaa.net/contact.html)
+- [shipping-policy.html](https://lipogandhaa.net/shipping-policy.html)
+- [refund-policy.html](https://lipogandhaa.net/refund-policy.html)
+- [privacy-policy.html](https://lipogandhaa.net/privacy-policy.html)
+- [terms-of-service.html](https://lipogandhaa.net/terms-of-service.html)
+- [disclaimer.html](https://lipogandhaa.net/disclaimer.html)
+- [affiliate-disclosure.html](https://lipogandhaa.net/affiliate-disclosure.html)
