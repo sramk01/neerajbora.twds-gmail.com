@@ -366,6 +366,8 @@ h4 {
     color: var(--vl-blue);
 }
 
+
+
 /* ---------- Cards ---------- */
 .vl-card {
     background: #fff;
@@ -405,10 +407,63 @@ h4 {
 }
 
 .vl-card img {
-    width: 250px;
-    height: 250px;
+    width: 150px;
+    height: 150px;
     border-radius: 50%;
 }
+
+
+
+
+
+/* ---------- Cards ---------- */
+.vg-vl{
+    background-color: #f1eef5;
+}
+
+.vl-card1 {
+    background: #fff;
+    border-top: 3px solid var(--vl-border);
+    border-radius: var(--vl-radius);
+    padding: 28px;
+    height: 100%;
+    box-shadow: var(--vl-shadow);
+    transition: transform .25s ease, box-shadow .25s ease;
+    text-align: center;
+}
+
+.vl-card1:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(10, 42, 92, .12);
+    border-color: #c9a45c;
+}
+
+.vl-card1 h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.vl-card1 h3 small {
+    font-size: .8rem;
+    font-weight: 500;
+    color: var(--vl-muted);
+    font-style: italic;
+}
+
+.vl-card1 p:last-child {
+    margin-bottom: 0;
+}
+
+.vl-card1 p {
+    color: var(--vl-muted);
+}
+
+.vl-card1 img {
+    width: auto;
+    height: auto;
+    border-radius: 50%;
+}
+
 
 
 .ingredient-tag {
@@ -764,8 +819,8 @@ h4 {
 
 /* ---------- Guarantee ---------- */
 .guarantee-box {
-    background: linear-gradient(135deg, #fffaf0, #fff);
-    border: 2px dashed var(--vl-gold);
+    background: #1E1643;
+   
     border-radius: 24px;
     padding: 36px;
 }
@@ -1041,14 +1096,14 @@ h4 {
 
 /* ---------- Footer ---------- */
 .site-footer {
-    background: radial-gradient(circle, #2D2266 0%, #251F53 15%, #211547 80%);
-    color: #9fb4d3;
+    background-color: #F3EBFD;
+    color: black;
     padding: 60px 0 24px;
     font-size: .93rem;
 }
 
 .site-footer h3 {
-    color: #fff;
+    color: black;
     font-size: 1rem;
     margin-bottom: 14px;
 }
@@ -1065,12 +1120,12 @@ h4 {
 }
 
 .site-footer a {
-    color: #9fb4d3;
+    color: black;
     text-decoration: none;
 }
 
 .site-footer a:hover {
-    color: #fff;
+    color: black;
 }
 
 .site-footer .btn-vl {
@@ -1080,7 +1135,7 @@ h4 {
 
 
 .footer-bottom {
-    border-top: 1px solid rgba(255, 255, 255, .1);
+    border-top: 1px solid rgba(42, 36, 36, 0.1);
     margin-top: 20px;
     padding-top: 18px;
     display: flex;
