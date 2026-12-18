@@ -1,3 +1,4 @@
+
 RewriteEngine On
 
 # ============================================
@@ -6,6 +7,36 @@ RewriteEngine On
 
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# ============================================
+# OLD PAGE ADDRESSES -> NEW PAGE ADDRESSES
+# ============================================
+
+RewriteRule ^overview(\.html)?/?$ /what-is-honeyharmony [R=301,L]
+RewriteRule ^formula-breakdown(\.html)?/?$ /honeyharmony-ingredients [R=301,L]
+RewriteRule ^key-benefits(\.html)?/?$ /honeyharmony-benefits [R=301,L]
+RewriteRule ^daily-routine(\.html)?/?$ /dosage-and-directions [R=301,L]
+RewriteRule ^bonus-library(\.html)?/?$ /bonus-guides [R=301,L]
+RewriteRule ^customer-stories(\.html)?/?$ /user-experiences [R=301,L]
+RewriteRule ^plans-and-pricing(\.html)?/?$ /buy-honeyharmony [R=301,L]
+RewriteRule ^help-center(\.html)?/?$ /questions-and-answers [R=301,L]
+RewriteRule ^satisfaction-guarantee(\.html)?/?$ /60-day-guarantee [R=301,L]
+RewriteRule ^get-in-touch(\.html)?/?$ /support [R=301,L]
+RewriteRule ^citations(\.html)?/?$ /scientific-sources [R=301,L]
+RewriteRule ^insights(\.html)?/?$ /wellness-journal [R=301,L]
+RewriteRule ^how-blood-sugar-works(\.html)?/?$ /understanding-blood-sugar [R=301,L]
+RewriteRule ^balanced-plate-method(\.html)?/?$ /building-a-balanced-plate [R=301,L]
+RewriteRule ^stress-and-glucose(\.html)?/?$ /stress-cortisol-and-blood-sugar [R=301,L]
+RewriteRule ^strength-training-and-insulin-sensitivity(\.html)?/?$ /muscle-and-insulin-sensitivity [R=301,L]
+RewriteRule ^smart-snacking(\.html)?/?$ /snacks-for-steady-glucose [R=301,L]
+RewriteRule ^botanical-spotlight-mango-tea-maca-ginseng(\.html)?/?$ /african-mango-green-tea-maca-ginseng [R=301,L]
+RewriteRule ^privacy-notice(\.html)?/?$ /privacy [R=301,L]
+RewriteRule ^terms-of-use(\.html)?/?$ /terms [R=301,L]
+RewriteRule ^returns-policy(\.html)?/?$ /refunds [R=301,L]
+RewriteRule ^health-disclaimer(\.html)?/?$ /medical-notice [R=301,L]
+RewriteRule ^earnings-disclosure(\.html)?/?$ /affiliate-notice [R=301,L]
+RewriteRule ^assets/images/haneyharmony-(.+)$ /static/img/$1 [R=301,L]
+RewriteRule ^assets/images/og-image\.jpg$ /static/img/og-image.jpg [R=301,L]
 
 # ============================================
 # EXTENSIONLESS URLS

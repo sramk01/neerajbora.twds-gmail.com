@@ -24,10 +24,10 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/main.css?v=20261201">
+    <link rel="stylesheet" href="assets/css/main.css?v=20261217">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -51,37 +51,45 @@
 </head>
 
 <body>
-    <div class="topline">
-        <div class="container">
-            <i class="fa-solid fa-truck"></i> Free US shipping on 3 &amp; 6 bottle bundles
-            <span class="d-none d-md-inline">&nbsp;&bull;&nbsp; 60-day refund guarantee &nbsp;&bull;&nbsp; One-time payment</span>
+    <div class="util-bar">
+        <div class="container util-inner">
+            <span><i class="fa-solid fa-shield-heart"></i>60-day refund guarantee</span>
+            <span class="d-none d-md-inline"><i class="fa-solid fa-truck-fast"></i>Free US shipping on 3 &amp; 6 bottle bundles</span>
+            <span class="d-none d-lg-inline"><i class="fa-regular fa-credit-card"></i>One-time payment, no subscription</span>
         </div>
     </div>
-    <header class="site-head sticky-top">
+    <header class="masthead sticky-top">
         <nav class="navbar navbar-expand-xl">
             <div class="container">
                 <a class="brand" href="index.html" aria-label="VapoLung homepage">
-                    <span class="brand-mark"><i class="fa-solid fa-lungs"></i></span>
-                    <span class="brand-word">VapoLung</span>
+                    <span class="brand-mark"><i class="fa-solid fa-leaf"></i></span>
+                    <span class="brand-word">Vapo<b>Lung</b></span>
                 </a>
-                <button class="navbar-toggler menu-btn" type="button" data-bs-toggle="collapse" data-bs-target="#siteMenu"
-                    aria-controls="siteMenu" aria-expanded="false" aria-label="Open menu">
-                    <i class="fa-solid fa-bars-staggered"></i>
-                </button>
+                <div class="d-flex align-items-center gap-2 order-xl-3">
+                    <a class="btn-coral btn-pill head-cta" href="order.html" rel="nofollow"><i class="fa-solid fa-bag-shopping me-2"></i>Order Now</a>
+                    <button class="navbar-toggler menu-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#siteMenu"
+                        aria-controls="siteMenu" aria-expanded="false" aria-label="Open menu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
                 <div class="collapse navbar-collapse" id="siteMenu">
-                    <ul class="navbar-nav ms-auto me-xl-3">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="overview.html">Overview</a></li>
-                    <li class="nav-item"><a class="nav-link" href="ingredients-breakdown.html">Formula</a></li>
-                    <li class="nav-item"><a class="nav-link" href="lung-benefits.html">Benefits</a></li>
-                    <li class="nav-item"><a class="nav-link" href="usage-guide.html">Usage</a></li>
-                    <li class="nav-item"><a class="nav-link" href="bonus-guides.html">Free Guides</a></li>
-                    <li class="nav-item"><a class="nav-link" href="customer-reviews.html">Reviews</a></li>
-                    <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
-                    <li class="nav-item"><a class="nav-link" href="journal.html">Journal</a></li>
-                    <li class="nav-item"><a class="nav-link" href="help-center.html">Help</a></li>
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">The Product</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="overview.html">Overview</a></li>
+                                <li><a class="dropdown-item" href="ingredients-breakdown.html">The Formula</a></li>
+                                <li><a class="dropdown-item" href="lung-benefits.html">Benefits</a></li>
+                                <li><a class="dropdown-item" href="usage-guide.html">Usage Guide</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="bonus-guides.html">Free Guides</a></li>
+                        <li class="nav-item"><a class="nav-link" href="customer-reviews.html">Reviews</a></li>
+                        <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                        <li class="nav-item"><a class="nav-link" href="journal.html">Journal</a></li>
+                        <li class="nav-item"><a class="nav-link" href="help-center.html">Help</a></li>
                     </ul>
-                    <a class="btn-coral btn-pill" href="order.html" rel="nofollow"><i class="fa-solid fa-bag-shopping me-1"></i> Buy VapoLung</a>
                 </div>
             </div>
         </nav>
@@ -122,72 +130,70 @@
         </section>
     </main>
 
-    <!-- ===== Footer ===== -->
     <footer class="site-foot">
-        <div class="container">
-            <div class="foot-cta">
-                <div>
-                    <h2>Breathing easier starts with one small daily habit</h2>
-                    <p>Pick a bundle, get the free guides and try VapoLung for 60 days with a full refund promise.</p>
+        <div class="foot-trust">
+            <div class="container">
+                <div class="trust-grid">
+                    <div class="trust-item"><i class="fa-solid fa-leaf"></i><span>Plant-based formula<small>Mullein, Ginger &amp; Lemon</small></span></div>
+                    <div class="trust-item"><i class="fa-solid fa-rotate-left"></i><span>60-day refund promise<small>Try it with no risk</small></span></div>
+                    <div class="trust-item"><i class="fa-solid fa-truck-fast"></i><span>Free US shipping<small>On 3 &amp; 6 bottle bundles</small></span></div>
+                    <div class="trust-item"><i class="fa-solid fa-lock"></i><span>Secure checkout<small>One-time payment only</small></span></div>
                 </div>
-                <a href="order.html" rel="nofollow" class="btn-coral btn-pill btn-big">Start My Order <i class="fa-solid fa-arrow-right-long ms-2"></i></a>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row g-4 foot-main">
+                <div class="col-lg-5">
+                    <a class="brand brand-light" href="index.html"><span class="brand-mark"><i class="fa-solid fa-leaf"></i></span><span class="brand-word">Vapo<b>Lung</b></span></a>
+                    <p class="mt-3">An herbal oral spray that pairs Mullein leaf, Ginger root and organic Lemon to help you keep your airways comfortable and your breathing relaxed, day after day.</p>
+                    <p class="small mb-2"><i class="fa-regular fa-envelope me-1"></i> Orders &amp; refunds: <a href="mailto:contact@customercs.com">contact@customercs.com</a></p>
+                    <a href="order.html" rel="nofollow" class="btn-coral btn-pill">Choose My Bundle <i class="fa-solid fa-arrow-right-long ms-2"></i></a>
+                </div>
+                <div class="col-lg-7">
+                    <div class="row g-4 foot-cols">
+                        <div class="col-6 col-md-4">
+                            <h3>The Product</h3>
+                            <a href="overview.html">Overview</a>
+                            <a href="ingredients-breakdown.html">The Formula</a>
+                            <a href="lung-benefits.html">Benefits</a>
+                            <a href="usage-guide.html">Usage Guide</a>
+                            <a href="bonus-guides.html">Free Guides</a>
+                        </div>
+                        <div class="col-6 col-md-4">
+                            <h3>Customers</h3>
+                            <a href="packages.html">Packages</a>
+                            <a href="customer-reviews.html">Reviews</a>
+                            <a href="refund-guarantee.html">Refund Guarantee</a>
+                            <a href="help-center.html">Help Center</a>
+                            <a href="contact-us.html">Contact Us</a>
+                        </div>
+                        <div class="col-6 col-md-4">
+                            <h3>Learn</h3>
+                            <a href="journal.html">Journal</a>
+                            <a href="how-your-lungs-work.html">How Lungs Work</a>
+                            <a href="posture-and-breathing.html">Posture &amp; Breathing</a>
+                            <a href="oral-sprays-vs-capsules.html">Sprays vs Capsules</a>
+                            <a href="sources.html">Sources</a>
+                        </div>
+                    </div>
+                </div>
             </div>
 
-            <div class="row g-4 foot-cols">
-                <div class="col-lg-4">
-                    <a class="brand brand-light" href="index.html"><span class="brand-mark"><i class="fa-solid fa-lungs"></i></span><span class="brand-word">VapoLung</span></a>
-                    <p class="mt-3">An herbal oral spray that pairs Mullein leaf, Ginger root and organic Lemon to help you
-                    keep your airways comfortable and your breathing relaxed, day after day.</p>
-                    <p class="small mb-0"><i class="fa-regular fa-envelope me-1"></i> Orders &amp; refunds: <a href="mailto:contact@customercs.com">contact@customercs.com</a></p>
-                </div>
-                <div class="col-6 col-md-3 col-lg-2">
-                    <h3>Discover</h3>
-                    <a href="overview.html">Overview</a>
-                    <a href="ingredients-breakdown.html">The Formula</a>
-                    <a href="lung-benefits.html">Benefits</a>
-                    <a href="usage-guide.html">Usage Guide</a>
-                    <a href="bonus-guides.html">Free Guides</a>
-                </div>
-                <div class="col-6 col-md-3 col-lg-2">
-                    <h3>Shop</h3>
-                    <a href="packages.html">Packages</a>
-                    <a href="customer-reviews.html">Reviews</a>
-                    <a href="refund-guarantee.html">Refund Guarantee</a>
-                    <a href="help-center.html">Help Center</a>
-                    <a href="contact-us.html">Contact Us</a>
-                </div>
-                <div class="col-6 col-md-3 col-lg-2">
-                    <h3>Read</h3>
-                    <a href="journal.html">Journal</a>
-                    <a href="how-your-lungs-work.html">How Lungs Work</a>
-                    <a href="posture-and-breathing.html">Posture &amp; Breathing</a>
-                    <a href="sources.html">Sources</a>
-                </div>
-                <div class="col-6 col-md-3 col-lg-2">
-                    <h3>Policies</h3>
+            <div class="foot-legal">
+                <p><strong>Please note:</strong> These statements have not been evaluated by the Food and Drug Administration. VapoLung is a dietary supplement and is not intended to diagnose, treat, cure or prevent any disease. Nothing on this site is medical advice or a replacement for an in-person visit with your physician. Check with a qualified healthcare provider before using any supplement, particularly if you are pregnant or breastfeeding, take medicine, or live with asthma, COPD or another health condition. If you have trouble breathing, get medical help right away.</p>
+                <p>Customer stories describe personal experiences. Results differ from person to person, the stories are not typical outcomes, and a few names or details were altered for privacy.</p>
+                <p class="mb-0">Some links on this site are affiliate links and we may be paid a commission if you buy. Details: <a href="earnings-disclosure.html">Earnings Disclosure</a>.</p>
+            </div>
+            <div class="foot-base">
+                <span>&copy; <span id="yearNow">2026</span> VapoLung &middot; vepolung.net</span>
+                <nav aria-label="Policies">
                     <a href="terms-of-use.html">Terms of Use</a>
                     <a href="privacy-notice.html">Privacy Notice</a>
                     <a href="returns.html">Returns</a>
                     <a href="health-disclaimer.html">Health Disclaimer</a>
                     <a href="earnings-disclosure.html">Earnings Disclosure</a>
-                </div>
-            </div>
-
-            <div class="foot-legal">
-                <p><strong>Please note:</strong> These statements have not been evaluated by the Food and Drug
-                Administration. VapoLung is a dietary supplement and is not intended to diagnose, treat, cure or prevent
-                any disease. Nothing on this site is medical advice or a replacement for an in-person visit with your
-                physician. Check with a qualified healthcare provider before using any supplement, particularly if you
-                are pregnant or breastfeeding, take medicine, or live with asthma, COPD or another health condition. If
-                you have trouble breathing, get medical help right away.</p>
-                <p>Customer stories describe personal experiences. Results differ from person to person, the stories are
-                not typical outcomes, and a few names or details were altered for privacy.</p>
-                <p class="mb-0">Some links on this site are affiliate links and we may be paid a commission if you buy.
-                Details: <a href="earnings-disclosure.html">Earnings Disclosure</a>.</p>
-            </div>
-            <div class="foot-base">
-                <span>&copy; <span id="yearNow">2026</span> VapoLung &middot; vepolung.net</span>
-                <span><a href="sitemap.xml">Sitemap</a> &middot; <a href="contact-us.html">Support</a></span>
+                    <a href="sitemap.xml">Sitemap</a>
+                </nav>
             </div>
         </div>
     </footer>
