@@ -271,3 +271,6 @@ html,body{overflow-x:clip!important}
 .sec-head.left .lead{margin-inline:0}
 .rx .rx-dose span{margin-top:4px}
 .duo>.panel>.textlink{align-self:flex-start}
+
+.guide{margin-inline:auto}
+.guide .tablewrap{margin:1em 0 1.2em}
