@@ -133,8 +133,7 @@ p{margin:0 0 1em}ul,ol{margin:0 0 1em;padding-left:1.25em}
 .pack li::before{content:"\2713";position:absolute;left:4px;color:var(--pri);font-weight:800}
 .pack li.off{opacity:.55}.pack li.off::before{content:"\2013"}
 .pack-total{margin:auto 0 12px}.pack-total s{opacity:.6}.pack-total strong{font-size:1.25rem;color:var(--head)}
-.cards-acc{display:flex;justify-content:center;gap:6px;margin:10px 0 0;flex-wrap:wrap}
-.cards-acc span{font-size:.68rem;font-weight:800;border:1px solid var(--line);border-radius:4px;padding:2px 6px;color:var(--head)}
+
 /* guarantee */
 .guar{display:grid;grid-template-columns:220px 1fr;gap:clamp(20px,4vw,44px);align-items:center;background:var(--surface);border:2px dashed var(--pri);border-radius:var(--r);padding:clamp(20px,4vw,40px)}
 /* faq */
@@ -289,3 +288,75 @@ table{max-width:100%}
 html,body{overflow-x:clip!important}
 /* sticky header */
 .masthead{position:sticky!important;position:-webkit-sticky;top:0!important;z-index:1030!important}
+
+/* == 2026-12 sales layout: everything below the home banner, plus inner pages == */
+:root{--navy:#121a4a;--navy2:#26378c;--brown:#7a380f;--brown2:#4a2608;--cream:#fff2e8;--o1:#f0a243;--o2:#d4501a;--o3:#b8470f;--glow:#ffb85c;--fc:"Barlow Condensed","Arial Narrow",sans-serif;--fd:"DM Sans",system-ui,sans-serif}
+main>section:not(.hero),.foot{font-family:var(--fd)}
+main>section:not(.hero) :is(h1,h2){font-family:var(--fc);font-weight:800;text-transform:uppercase;line-height:1.04;letter-spacing:.005em;text-wrap:balance;color:var(--navy)}
+main>section:not(.hero) h1{font-size:clamp(2.3rem,5.4vw,3.9rem)}
+main>section:not(.hero) h2{font-size:clamp(2rem,4.2vw,3.05rem)}
+main>section:not(.hero) .prose h2{font-size:clamp(1.6rem,3vw,2.1rem)}
+main>section:not(.hero) h3{font-family:var(--fc);font-weight:700;font-size:1.45rem;color:var(--navy)}
+main>section:not(.hero) h2 em{font-style:normal;color:var(--o3)}
+main>section:not(.hero) .kicker{font-family:var(--fd);letter-spacing:.16em;color:var(--o3)}
+main>section:not(.hero) .btn:not(.btn-ghost){background:linear-gradient(135deg,#bd4d10,#a8320c);border:0;color:#fff;font-family:var(--fc);font-size:1.3rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;border-radius:6px;padding:16px 32px}
+main>section:not(.hero) .btn-ghost{border-radius:6px;color:var(--navy);border-color:var(--navy)}
+.sec-head h2::after{content:"";display:block;width:72px;height:4px;margin:18px auto 0;background:var(--o1);border-radius:2px}
+.sec-tint{background:var(--cream)}:where(main>.sec:not(.sec-tint)){background:#fff}
+
+/* stat bar */
+.statbar{background:linear-gradient(90deg,var(--navy),var(--navy2) 50%,var(--navy));color:#fff}
+.statbar dl{display:grid;grid-template-columns:repeat(4,1fr);margin:0;padding:22px 0;text-align:center}
+.statbar dl>div{display:flex;flex-direction:column-reverse}.statbar dd{margin:0;font:800 2.5rem/1.05 var(--fc);color:var(--glow)}.statbar dt{font-size:.95rem;color:#dfe4ff}
+
+/* dark sections */
+main>section.navy,main>section.sec:has(.packs){background:linear-gradient(180deg,#1b2566,var(--navy));color:#d5dbf5}
+main>section.brown,main>section.banner{background:linear-gradient(135deg,var(--brown2),var(--brown) 55%,#823d0e);color:#f8e7d8}
+main>section:is(.navy,.brown,.banner) :is(h1,h2,h3),main>section.sec:has(.packs) h2{color:#fff}
+main>section:is(.navy,.brown) h2 em,main>section:is(.navy,.brown,.banner) .kicker,main>section.sec:has(.packs) .kicker,main>section.sec:has(.packs) h2 em{color:var(--glow)}
+main>section:is(.navy,.brown,.banner) a:not(.btn),.banner .crumbs{color:#fff}
+main>section.banner{border:0}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.duo>div{border-radius:10px;padding:30px 32px;background:#4b1c45;border:1px solid #8d3a5b}.duo>div+div{background:#0f4250;border-color:#23806f}
+.duo h3{text-transform:uppercase;margin-bottom:16px}.duo ul{list-style:none;margin:0;padding:0}.duo li{position:relative;padding:8px 0 8px 32px;color:#fff}
+.duo li::before{content:"\2715";position:absolute;left:4px;color:#ff8f8f;font-weight:700}.duo>div+div li::before{content:"\2713";color:#5fe3a1}
+.fine{font-size:.92rem;max-width:760px;margin:24px auto 0;text-align:center}
+
+/* formula */
+.formula{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,6vw,80px);align-items:center}.formula figure{margin:0}.formula figure img{margin-inline:auto;max-height:430px;width:auto}
+
+/* steps and ingredient cards */
+.step{text-align:center;border:0;border-radius:10px;padding:34px 28px;background:#fff;box-shadow:0 10px 26px #6b2f0c1a}
+main>.sec:not(.sec-tint) .step{background:var(--cream);box-shadow:none}
+.step::before{margin:0 auto 16px;width:54px;height:54px;background:linear-gradient(135deg,var(--o1),var(--o2));font-family:var(--fc);font-size:1.7rem;font-weight:800}
+.step h3,.nine h3{text-transform:uppercase}
+.nine{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.nine article{background:#fff;border:1px solid #f2dccb;border-radius:10px;padding:28px 24px;text-align:center}
+.nine h3{margin:0 0 10px}.nine p{margin:0}.nine .tagline{display:inline-block;background:var(--cream);color:#a33f0d;font-weight:600;font-size:.92rem;border-radius:4px;padding:3px 10px;margin-bottom:12px}
+.labelshot{margin:34px auto 0;max-width:900px}.labelshot img{border-radius:10px;width:100%}.labelshot figcaption{text-align:center;margin-top:12px}
+.layout-b .ingr{border:1px solid #f2dccb}.ing-ic{color:var(--o2);background:var(--cream)}main>section .dose{color:#a33f0d}
+
+/* review notes on brown */
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.notes article{background:#33190a;border-radius:10px;padding:28px 26px}.notes p{margin:0}.notes .side{font-weight:700;color:#7fe0a6;margin-bottom:10px}.notes .side.con{color:var(--glow)}
+
+/* packages */
+main>section .packs{align-items:center;gap:30px;max-width:1060px;margin-inline:auto}
+main>section .pack{border:3px solid var(--o1);border-radius:34px;padding:30px 26px;color:#33394f;background:#fff}
+main>section .pack h3{font-family:var(--fd);font-size:1.6rem;color:#111;margin:0}main>section .pack-days{color:inherit;font-weight:500}
+main>section .pack-tag{background:var(--o3);letter-spacing:.02em;text-transform:none;font-size:.92rem}
+main>section .pack-img{height:180px}main>section .pack-img img{max-height:180px}
+main>section .pack-price{font-family:var(--fd);color:#111}.pack-price b{font-weight:700}
+main>section .pack-save{background:none;color:#0b7a2c;font-size:1.05rem;padding:0}
+main>section .pack .btn:not(.btn-ghost){background:#ffc629;color:#151515;font-family:var(--fd);border-radius:999px;font-size:1.15rem}
+main>section .pack-best{background:linear-gradient(180deg,#a64f14,#7d3609);border-color:#c96a22;color:#fff;transform:none;padding-block:34px;box-shadow:none}
+main>section .pack-best :is(h3,.pack-price,.pack-total strong,.pack-save){color:#fff}main>section .pack-best li{border-color:#ffffff45}.pack-best li::before{color:#ffd27a}
+.pack-best .offer{width:170px;margin:4px auto 10px}
+
+/* guarantee, questions */
+main>section .guar{border:0;background:#fff;box-shadow:0 14px 34px #6b2f0c1f}
+.oath{max-width:760px;margin-inline:auto;background:#fff;border-radius:12px;padding:clamp(28px,5vw,56px);text-align:center;box-shadow:0 14px 34px #6b2f0c1f}.oath>img{width:200px;margin:0 auto 24px}
+.qas{max-width:860px;margin-inline:auto;display:grid;gap:14px}.qas>div{background:#fff;border:1px solid #f2dccb;border-radius:8px;padding:24px 28px}.qas h3{font-family:var(--fd)!important;font-size:1.12rem!important;margin-bottom:8px}.qas p{margin:0}
+main>section.cta-band{background:linear-gradient(135deg,var(--brown2),var(--brown) 55%,#823d0e)}main>section.cta-band :is(h2,p){color:#fff}main>section.cta-band h2 em{color:var(--glow)}
+.foot{background:#000;color:#cfcfcf}.foot h2{font-family:var(--fd)}
+@media(max-width:980px){.formula{grid-template-columns:1fr}.nine,.notes{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.statbar dl{grid-template-columns:1fr 1fr;gap:18px 8px}.statbar dd{font-size:2.1rem}.duo,.nine,.notes{grid-template-columns:1fr}.duo>div{padding:24px 20px}.sec-head h2::after{margin-left:0}.qas>div{padding:20px}main>section .pack{border-radius:26px}.formula figure img{max-height:300px;width:auto!important}}
